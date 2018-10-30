@@ -12,6 +12,8 @@ use of these images are provided in the [CI setup](./CI-setup) and
 
 The Docker-Coq images are based on [Debian 9](https://hub.docker.com/_/debian/) and contain 15 essential APT packages (specified in the [Dockerfile from the GitHub docker-base repository](https://github.com/coq-community/docker-base/blob/master/Dockerfile#L5-L22)).
 
+All images have `coq` as default user with UID = GID = 1000, along with `sudo` permissions.  
+
 Relying on the OCaml package manager [opam 2.0](https://opam.ocaml.org/doc/Manual.html), Coq is installed in *two* opam switches (resp. in a single opam switch for Coq ≤ 8.6).
 
 A Docker image is provided for both:
@@ -21,6 +23,8 @@ A Docker image is provided for both:
 By convention, the `coqorg/coq:latest` image (or more succinctly `coqorg/coq`) always refers to the latest *stable* version of Coq.
 
 For convenience, some synonymous image tags are also provided (e.g., `coqorg/coq:8.4` for `coqorg/coq:8.4.6`) as summarized in the table below.
+
+## Supported tags
 
 | [`coq` image tags](https://hub.docker.com/r/coqorg/coq/tags/) | default switch | secondary switch | opam packages |
 | -------------- | -------------- | ------------- | ------------- |
