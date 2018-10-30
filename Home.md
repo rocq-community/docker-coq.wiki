@@ -24,10 +24,10 @@ By convention, the `coqorg/coq:latest` image (or more succinctly `coqorg/coq`) a
 
 For convenience, some synonymous image tags are also provided (e.g., `coqorg/coq:8.4` for `coqorg/coq:8.4.6`) as summarized in the table below.
 
-## Supported tags
+## [Supported tags](https://hub.docker.com/r/coqorg/coq/tags/)
 
-| [`coq` image tags](https://hub.docker.com/r/coqorg/coq/tags/) | default switch | secondary switch | opam packages |
-| -------------- | -------------- | ------------- | ------------- |
+| coq image tags | default switch | secondary switch | opam packages |
+| -------------- | -------------- | ---------------- | ------------- |
 | dev | 4.05.0 | 4.07.0+flambda | opam-depext, coq, coq-bignums |
 | latest = 8.8 = 8.8.2 | 4.05.0 | 4.07.0+flambda | opam-depext, coq, coq-bignums |
 | 8.7 = 8.7.2 | 4.05.0 | 4.07.0+flambda | opam-depext, coq, coq-bignums |
