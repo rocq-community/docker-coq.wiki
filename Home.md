@@ -9,3 +9,24 @@ repository](https://hub.docker.com/r/coqorg/coq/).
 The content of these images is summarized below. Details regarding the
 use of these images are provided in the [CI setup](./CI-setup) and
 [CLI usage](./CLI-usage) pages.
+
+The Docker-Coq images are based on [Debian 9](https://hub.docker.com/_/debian/) and contain 15 essential APT packages (specified in the `Dockerfile` from the [GitHub docker-base repository](https://github.com/coq-community/docker-base/)).
+
+Relying on the OCaml package manager [opam 2.0](https://opam.ocaml.org/doc/Manual.html), Coq is installed in *two* opam switches (resp. in a single opam switch for Coq ≤ 8.6).
+
+A Docker image is provided for both:
+- the **development version** of Coq (nightly build) *via* `coqorg/coq:dev`;
+- the **last patchlevel version of each stable version** (since Coq 8.4.6) *via* `coqorg/coq:$VERSION`.
+
+By convention, the `coqorg/coq:latest` image (or more succinctly `coqorg/coq`) always refers to the latest *stable* version of Coq.
+
+For convenience, some synonymous image tags are also provided (e.g., `coqorg/coq:8.4` for `coqorg/coq:8.4.6`) as summarized in the table below.
+
+| [`coq` image tags](https://hub.docker.com/r/coqorg/coq/tags/) | default switch | opam switches | opam packages |
+| -------------- | -------------- | ------------- | ------------- |
+| dev | 4.05.0 | 4.05.0, 4.07.0+flambda | coq, coq-bignums |
+| latest = 8.8 = 8.8.2 | 4.05.0 | 4.05.0, 4.07.0+flambda | coq, coq-bignums |
+| 8.7 = 8.7.2 | 4.05.0 | 4.05.0, 4.07.0+flambda | coq, coq-bignums |
+| 8.6 = 8.6.1 | 4.02.3 | 4.02.3 | coq, coq-bignums |
+| 8.5 = 8.5.3 | 4.02.3 | 4.02.3 | coq |
+| 8.4 = 8.4.6 | 4.02.3 | 4.02.3 | coq |
