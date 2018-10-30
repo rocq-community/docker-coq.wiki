@@ -10,7 +10,7 @@ The content of these images is summarized below. Details regarding the
 use of these images are provided in the [CI setup](./CI-setup) and
 [CLI usage](./CLI-usage) pages.
 
-The Docker-Coq images are based on [Debian 9](https://hub.docker.com/_/debian/) and contain 15 essential APT packages (specified in the `Dockerfile` from the [GitHub docker-base repository](https://github.com/coq-community/docker-base/)).
+The Docker-Coq images are based on [Debian 9](https://hub.docker.com/_/debian/) and contain 15 essential APT packages (specified in the [Dockerfile from the GitHub docker-base repository](https://github.com/coq-community/docker-base/blob/master/Dockerfile#L5-L22)).
 
 Relying on the OCaml package manager [opam 2.0](https://opam.ocaml.org/doc/Manual.html), Coq is installed in *two* opam switches (resp. in a single opam switch for Coq ≤ 8.6).
 
