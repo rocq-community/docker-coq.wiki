@@ -40,3 +40,76 @@ on your personal workstation, because this would amount to provide the
 default user with `root` permissions without `sudo`-like password
 prompt protection.
 [(cf. doc)](https://docs.docker.com/engine/security/security/#docker-daemon-attack-surface)
+
+## Using the Docker Coq images
+
+The provided Docker images are useful for both:
+
+1. Continous Integration for Coq-based projects (see the corresponding
+   [CI setup](./CI-setup) page)
+2. Manual experiments: using Docker to easily fetch a image and use a
+   given version of Coq (a stable release or the latest `dev` version)
+
+The sequel of this section elaborates on the 2nd item.
+
+### A useful one-liner
+
+A useful command to remember is the following one-liner:
+
+    docker run --rm -it coqorg/coq:dev rlwrap coqtop
+
+which has the following outcome:
+
+- it pulls from the Docker Hub registry the `coqorg/coq:dev` image
+  (only the first time, subsequent executions of the same command will
+  reuse the locally-available image);
+- it creates a container from the image specification;
+- it runs the container, overriding the default start program with
+  `rlwrap coqtop`, enabling interactive mode (`-i`) and allocating a
+  pseudo-TTY (`-t`) for more convenience;
+- the option `--rm` tells the Docker Engine that the container should
+  be removed when the started process (here, `rlwrap`) terminates
+  (namely in this case, if one types the `Ctrl+D` keystroke).
+
+### Selecting the version of Coq and OCaml
+
+First, check the list of supported versions in
+[this table](https://github.com/coq-community/docker-coq/wiki#supported-tags).
+
+Then, run the desired version of Coq by typing the following command:
+
+    docker run -it coqorg/coq:$coq_version
+
+(which is the same as `docker run -it coqorg/coq:$coq_version bash --login`).
+
+This will run a container with an interactive Bash shell. Then type:
+
+    opam switch
+
+(which will show the list of installed OPAM switches in the container).
+
+From now on, usual
+[opam 2.0 commands](https://opam.ocaml.org/doc/Usage.html) apply.
+
+For example, to use the `COMPILER_EDGE` switch, you may type:
+
+* either `opam switch $COMPILER_EDGE`,
+* or `eval $(opam env --switch=$COMPILER_EDGE --set-switch)`
+
+### Other Docker commands
+
+Beyond `docker run`, the following commands can be very useful:
+
+* `docker pull $image_name` to fetch an image  
+  (this can be used to update a local image if it has been upgraded in
+  the Docker registry)
+* `docker images` to show the list of locally-available images;
+* `docker ps` to show the list of running containers;
+* `docker ps -a` to show the list of all containers;
+* `docker stop $container_name` to stop a container;
+* `docker start -ai $container_name` to start a stopped container and attach the terminal;
+* `docker rm $container_name` to remove a container;
+* `docker rmi $image_name` to remove a local image.
+
+For more details, see the
+[online doc](https://docs.docker.com/engine/reference/commandline/docker/).
