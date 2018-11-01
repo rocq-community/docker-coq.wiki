@@ -113,3 +113,18 @@ Beyond `docker run`, the following commands can be very useful:
 
 For more details, see the
 [online doc](https://docs.docker.com/engine/reference/commandline/docker/).
+
+### Tip: building a project on the host with a dockerized Coq
+
+Docker allows one to bind-mount some directories or files from the
+host in containers. This can be used to build a project on the host.
+For example, assume that:
+
+* the host machine contains a directory `DIR=/home/user/Proj` with
+  some Coq theories and a `_CoqProject` file;
+* the UID of `user` is 1000, so there will be no perms mismatch issue;
+
+then we can build one such project with Coq 8.8 by typing:
+
+    docker run --rm -it -v $DIR:/tmp/foo -w /tmp/foo coqorg/coq:8.8 \
+	  bash --login -c "coq_makefile -f _CoqProject -o Makefile && make"
