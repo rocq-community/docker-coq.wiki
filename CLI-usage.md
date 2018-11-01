@@ -122,7 +122,7 @@ For example, assume that:
 
 * the host machine contains a directory `DIR=/home/user/Proj` with
   some Coq theories and a `_CoqProject` file;
-* the UID of `user` is 1000, so there will be no perms mismatch issue;
+* the UID of `user` is 1000 (so there will be no permissions mismatch issue);
 
 then we can build one such project with Coq 8.8 by typing:
 
