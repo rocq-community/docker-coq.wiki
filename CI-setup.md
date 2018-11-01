@@ -35,3 +35,26 @@ For comprehensive documentation on GitLab CI, see the following pages:
 * <https://docs.gitlab.com/ce/ci/>
 * <https://docs.gitlab.com/ce/ci/yaml/>
 * <https://docs.gitlab.com/ce/ci/docker/using_docker_build.html>
+
+## Remarks
+
+* The default working directory of the Docker-Coq images is
+  `/home/coq`.
+* If you need to install some dependencies, make sure to:
+  * Run `sudo apt-get update -y -q` before installing packages with
+    `DEBIAN_FRONTEND=noninteractive sudo apt-get install -y -q …`
+    (because the APT cache has been cleaned in the published images)
+  * (Alternatively, you may use `opam-depext` as follows: `sudo
+    apt-get update -y -q && opam depext -i -y conf-gmp.1`)
+  * Also, run `opam update -y` before installing OPAM packages with
+    `opam install -y …`
+* The Docker-Coq images contain the following environment variables:
+  * `NJOBS`: `"2"`,
+  * `COMPILER`: default switch name,
+  * `COMPILER_EDGE`: secondary switch name (if applicable),
+  * `COQ_VERSION`: self-explanatory,
+  * `COQ_EXTRA_OPAM`: either `"coq-bignums"` or the empty string.
+* If you need to use Coq with the bleeding-edge version of OCaml,
+  select the `COMPILER_EDGE` switch using the appropriate `opam 2.0`
+  command as recalled in the page
+  [CLI usage](./CLI-usage#selecting-the-version-of-coq-and-ocaml).
