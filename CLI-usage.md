@@ -21,7 +21,7 @@ Follow one of the following approaches:
 Follow one of the following approaches:
 
 * <https://docs.docker.com/docker-for-windows/install/> (Docker for Windows)  
-  (*beware that this enable Hyper-V, which is incompatible with VirtualBox*)
+  (*beware that this enables Hyper-V, which is incompatible with VirtualBox*)
 * <https://docs.docker.com/toolbox/overview/> (Docker Toolbox for Windows)  
   (*legacy distribution using `docker-machine` and VirtualBox*)
 
