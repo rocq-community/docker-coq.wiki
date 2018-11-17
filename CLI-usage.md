@@ -1,3 +1,19 @@
+<!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
+**Table of Contents**
+
+- [Docker-Coq and CLI usage](#docker-coq-and-cli-usage)
+    - [Installing Docker](#installing-docker)
+        - [Under GNU/Linux (amd64)](#under-gnulinux-amd64)
+        - [Under macOS](#under-macos)
+        - [Under Windows](#under-windows)
+        - [Convenience config for GNU/Linux and macOS](#convenience-config-for-gnulinux-and-macos)
+    - [Using the Docker Coq images](#using-the-docker-coq-images)
+        - [A useful one-liner](#a-useful-one-liner)
+        - [Selecting the version of Coq and OCaml](#selecting-the-version-of-coq-and-ocaml)
+        - [Other Docker commands](#other-docker-commands)
+        - [Tip: building a project on the host with a dockerized Coq](#tip-building-a-project-on-the-host-with-a-dockerized-coq)
+
+<!-- markdown-toc end -->
 # Docker-Coq and CLI usage
 
 ## Installing Docker
