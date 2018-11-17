@@ -6,7 +6,7 @@
     - [Under macOS](#under-macos)
     - [Under Windows](#under-windows)
     - [Convenience config for GNU/Linux and macOS](#convenience-config-for-gnulinux-and-macos)
-- [Using the Docker Coq images](#using-the-docker-coq-images)
+- [Using the Docker-Coq images](#using-the-docker-coq-images)
     - [A useful one-liner](#a-useful-one-liner)
     - [Selecting the version of Coq and OCaml](#selecting-the-version-of-coq-and-ocaml)
     - [Other Docker commands](#other-docker-commands)
@@ -54,7 +54,7 @@ default user with `root` permissions without `sudo`-like password
 prompt protection.
 [(cf. doc)](https://docs.docker.com/engine/security/security/#docker-daemon-attack-surface)
 
-# Using the Docker Coq images
+# Using the Docker-Coq images
 
 The provided Docker images are useful for both:
 
