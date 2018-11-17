@@ -1,38 +1,35 @@
 <!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
 **Table of Contents**
 
-- [Docker-Coq and CLI usage](#docker-coq-and-cli-usage)
-    - [Installing Docker](#installing-docker)
-        - [Under GNU/Linux (amd64)](#under-gnulinux-amd64)
-        - [Under macOS](#under-macos)
-        - [Under Windows](#under-windows)
-        - [Convenience config for GNU/Linux and macOS](#convenience-config-for-gnulinux-and-macos)
-    - [Using the Docker Coq images](#using-the-docker-coq-images)
-        - [A useful one-liner](#a-useful-one-liner)
-        - [Selecting the version of Coq and OCaml](#selecting-the-version-of-coq-and-ocaml)
-        - [Other Docker commands](#other-docker-commands)
-        - [Tip: building a project on the host with a dockerized Coq](#tip-building-a-project-on-the-host-with-a-dockerized-coq)
+- [Installing Docker](#installing-docker)
+    - [Under GNU/Linux (amd64)](#under-gnulinux-amd64)
+    - [Under macOS](#under-macos)
+    - [Under Windows](#under-windows)
+    - [Convenience config for GNU/Linux and macOS](#convenience-config-for-gnulinux-and-macos)
+- [Using the Docker Coq images](#using-the-docker-coq-images)
+    - [A useful one-liner](#a-useful-one-liner)
+    - [Selecting the version of Coq and OCaml](#selecting-the-version-of-coq-and-ocaml)
+    - [Other Docker commands](#other-docker-commands)
+    - [Tip: building a project on the host with a dockerized Coq](#tip-building-a-project-on-the-host-with-a-dockerized-coq)
 
 <!-- markdown-toc end -->
-# Docker-Coq and CLI usage
+# Installing Docker
 
-## Installing Docker
-
-### Under GNU/Linux (amd64)
+## Under GNU/Linux (amd64)
 
 To install **Docker CE**, you can follow the
 [installation instructions from the official documentation](https://docs.docker.com/install/#supported-platforms)
 or (for Debian stable or Ubuntu ≥ 16.04) directly execute this script:
 [bin/install-docker.sh](./bin/install-docker.sh)
 
-### Under macOS
+## Under macOS
 
 Follow one of the following approaches:
 
 * <https://docs.docker.com/docker-for-mac/install/> (Docker + docker-compose for macOS)
 * <https://docs.docker.com/docker-for-mac/docker-toolbox/> (alternative installation)
 
-### Under Windows
+## Under Windows
 
 Follow one of the following approaches:
 
@@ -41,7 +38,7 @@ Follow one of the following approaches:
 * <https://docs.docker.com/toolbox/overview/> (Docker Toolbox for Windows)  
   (*legacy distribution using `docker-machine` and VirtualBox*)
 
-### Convenience config for GNU/Linux and macOS
+## Convenience config for GNU/Linux and macOS
 
 As the Docker daemon socket is owned by `root`, you will need to
 prepend all `docker` CLI commands by `sudo`.
@@ -57,7 +54,7 @@ default user with `root` permissions without `sudo`-like password
 prompt protection.
 [(cf. doc)](https://docs.docker.com/engine/security/security/#docker-daemon-attack-surface)
 
-## Using the Docker Coq images
+# Using the Docker Coq images
 
 The provided Docker images are useful for both:
 
@@ -68,7 +65,7 @@ The provided Docker images are useful for both:
 
 The sequel of this section elaborates on the 2nd item.
 
-### A useful one-liner
+## A useful one-liner
 
 A useful command to remember is the following one-liner:
 
@@ -87,7 +84,7 @@ which has the following outcome:
   be removed when the started process (here, `rlwrap`) terminates
   (namely in this case, if one types the `Ctrl+D` keystroke).
 
-### Selecting the version of Coq and OCaml
+## Selecting the version of Coq and OCaml
 
 First, check the list of supported versions in
 [this table](https://github.com/coq-community/docker-coq/wiki#supported-tags).
@@ -112,7 +109,7 @@ For example, to use the `COMPILER_EDGE` switch, you may type:
 * either `opam switch $COMPILER_EDGE`,
 * or `eval $(opam env --switch=$COMPILER_EDGE --set-switch)`
 
-### Other Docker commands
+## Other Docker commands
 
 Beyond `docker run`, the following commands can be very useful:
 
@@ -130,7 +127,7 @@ Beyond `docker run`, the following commands can be very useful:
 For more details, see the
 [online doc](https://docs.docker.com/engine/reference/commandline/docker/).
 
-### Tip: building a project on the host with a dockerized Coq
+## Tip: building a project on the host with a dockerized Coq
 
 Docker allows one to bind-mount some directories or files from the
 host in containers. This can be used to build a project on the host.
