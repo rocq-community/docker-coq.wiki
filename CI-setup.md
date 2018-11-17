@@ -7,7 +7,7 @@ additional APT or OPAM packages using `sudo apt-get` or `opam`.
 
 ## Travis CI config
 
-The following two repos contain some Travis CI configuration example:
+The following two repos contain some Travis CI configuration template:
 
 1. <https://github.com/erikmd/docker-coq-travis-ci-demo-1>
 2. <https://github.com/erikmd/docker-coq-travis-ci-demo-2>
@@ -21,7 +21,7 @@ e.g. [this page](https://docs.travis-ci.com/user/docker/).
 
 ## GitLab CI config
 
-The following two repos contain some GitLab CI configuration example:
+The following two repos contain some GitLab CI configuration template:
 
 1. <https://gitlab.com/erikmd/docker-coq-gitlab-ci-demo-1>
 2. <https://gitlab.com/erikmd/docker-coq-gitlab-ci-demo-2>
