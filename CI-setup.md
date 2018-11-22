@@ -1,9 +1,10 @@
 # Docker-Coq and CI setup
 
-The provided Docker-Coq images can be used to easily setup CI for
-Coq-based projects. In particular, it is not needed anymore to
-recompile Coq at each test-build, and it is possible to install
-additional APT or OPAM packages using `sudo apt-get` or `opam`.
+The provided [Docker-Coq images](https://github.com/coq-community/docker-coq/wiki#docker-coq-images)
+can be used to easily setup CI for Coq-based projects.
+In particular, it is not needed anymore to recompile Coq at each
+test-build, and it is possible to install additional APT or OPAM
+packages using `sudo apt-get` or `opam`.
 
 ## Travis CI config
 
