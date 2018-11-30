@@ -133,11 +133,14 @@ Docker allows one to bind-mount some directories or files from the
 host in containers. This can be used to build a project on the host.
 For example, assume that:
 
-* the host machine contains a directory `DIR=/home/user/Proj` with
+* the host machine contains a directory `/home/user/Proj` with
   some Coq theories and a `_CoqProject` file;
-* the UID of `user` is 1000 (so there will be no permissions mismatch issue);
+* the UID of the current `user` is 1000 (so there will be no permissions mismatch issue);
 
 then we can build one such project with Coq 8.8 by typing:
 
-    docker run --rm -it -v $DIR:/tmp/foo -w /tmp/foo coqorg/coq:8.8 \
+    cd /home/user/Proj
+    docker run --rm -it -v "$PWD:$PWD" -w "$PWD" coqorg/coq:8.8 \
 	  bash --login -c "coq_makefile -f _CoqProject -o Makefile && make"
+
+(using the [builtin Bash variable PWD](https://www.gnu.org/software/bash/manual/html_node/Bash-Variables.html#index-PWD)).
