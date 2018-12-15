@@ -106,8 +106,8 @@ From now on, usual
 
 For example, to use the `COMPILER_EDGE` switch, you may type:
 
-* either `opam switch $COMPILER_EDGE`,
-* or `eval $(opam env --switch=$COMPILER_EDGE --set-switch)`
+* either `opam switch $COMPILER_EDGE ; eval $(opam env)` (global switch change),
+* or `eval $(opam env --switch=$COMPILER_EDGE --set-switch)` (session-local switch change)
 
 ## Other Docker commands
 
