@@ -35,3 +35,5 @@ For convenience, some synonymous image tags are also provided (e.g., `coqorg/coq
 | 8.6 = 8.6.1 | 4.02.3 | | opam-depext, coq, coq-bignums |
 | 8.5 = 8.5.3 | 4.02.3 | | opam-depext, coq |
 | 8.4 = 8.4.6 | 4.02.3 | | opam-depext, coq |
+
+**Note:** The switches identifiers are available as *environment variables* in the images, see the related [CI setup / Remarks](https://github.com/coq-community/docker-coq/wiki/CI-setup#remarks) section.
