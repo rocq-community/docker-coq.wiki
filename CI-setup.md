@@ -20,6 +20,8 @@ committed among the sources.
 For additional documentation on using Docker with Travis CI, see
 e.g. [this page](https://docs.travis-ci.com/user/docker/).
 
+Also, you might be interested in the [coq-community project templates](https://github.com/coq-community/manifesto/tree/master/templates), which incorporates a template to generate a Travis CI configuration with docker-coq + opam as well as Nix.
+
 ## GitLab CI config
 
 The following two repos contain some GitLab CI configuration template:
