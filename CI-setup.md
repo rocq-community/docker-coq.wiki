@@ -45,7 +45,7 @@ For comprehensive documentation on GitLab CI, see the following pages:
   `/home/coq`.
 * If you need to install some dependencies, make sure to:
   * Run `sudo apt-get update -y -q` before installing packages with
-    `DEBIAN_FRONTEND=noninteractive sudo apt-get install -y -q …`
+    `sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -q …`
     (because the APT cache has been cleaned in the published images)
   * (Alternatively, you may use `opam-depext` as follows: `sudo
     apt-get update -y -q && opam depext -i -y conf-gmp.1`)
