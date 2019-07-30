@@ -44,7 +44,7 @@ For comprehensive documentation on GitLab CI, see the following pages:
 * The default working directory of the Docker-Coq images is
   `/home/coq`.
 * If you need to install some dependencies, make sure to:
-  * Run `sudo apt-get update -y -q` before installing packages with
+  * Run `sudo apt-get update -y -q` before installing packages with:  
     `sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -q …`
     (because the APT cache has been cleaned in the published images)
   * (Alternatively, you may use `opam-depext` as follows: `sudo
