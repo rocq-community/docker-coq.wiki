@@ -61,3 +61,7 @@ For comprehensive documentation on GitLab CI, see the following pages:
   select the `COMPILER_EDGE` switch using the appropriate `opam 2.0`
   command as recalled in the page
   [CLI usage](./CLI-usage#selecting-the-version-of-coq-and-ocaml).
+
+## Related links
+
+Some additional examples of templates, using both [Nix](https://github.com/coq-community/manifesto/wiki/Continuous-Integration-with-Nix) and the [docker-coq-travis-ci-demo-1](https://github.com/erikmd/docker-coq-travis-ci-demo-1) setup, are available in the [`templates/`](https://github.com/coq-community/manifesto/tree/master/templates) directory of the [coq-community/manifesto](https://github.com/coq-community/manifesto/) repository.
