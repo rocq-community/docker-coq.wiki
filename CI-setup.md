@@ -64,5 +64,5 @@ For comprehensive documentation on GitLab CI, see the following pages:
 
 ## Related links
 
-* Other examples of templates, using both [Nix](https://github.com/coq-community/manifesto/wiki/Continuous-Integration-with-Nix) and the [docker-coq-travis-ci-demo-1](https://github.com/erikmd/docker-coq-travis-ci-demo-1) setup, are available in the [`templates/`](https://github.com/coq-community/manifesto/tree/master/templates) directory of the [coq-community/manifesto](https://github.com/coq-community/manifesto/) repository.
+* Other examples of templates, relying on both [Nix](https://github.com/coq-community/manifesto/wiki/Continuous-Integration-with-Nix) and the [docker-coq-travis-ci-demo-1](https://github.com/erikmd/docker-coq-travis-ci-demo-1) setup, are available in the [`templates/`](https://github.com/coq-community/manifesto/tree/master/templates) directory of the [coq-community/manifesto](https://github.com/coq-community/manifesto/) repository.
 * If your project under test relies on [math-comp](https://github.com/math-comp/math-comp), you might be interested in using the [mathcomp/mathcomp](https://hub.docker.com/r/mathcomp/mathcomp) or [mathcomp/mathcomp-dev](https://hub.docker.com/r/mathcomp/mathcomp-dev) Docker images, which contain the opam package `coq-mathcomp-character` and its dependencies prebuilt.
