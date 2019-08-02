@@ -17,7 +17,7 @@ All images have `coq` as default user with UID = GID = 1000, along with `sudo` p
 Relying on the OCaml package manager [opam 2.0](https://opam.ocaml.org/doc/Manual.html), Coq is installed in *two* opam switches (resp. in a single opam switch for Coq ≤ 8.6).
 
 A Docker image is provided for both:
-- the **development version** of Coq (nightly build) *via* `coqorg/coq:dev`,
+- the **development version** of Coq (nightly build from 00:15 UTC+2) *via* `coqorg/coq:dev`,
 - the **last patchlevel of each release** (since Coq 8.4.6) *via* `coqorg/coq:$VERSION`.
 
 By convention, the `coqorg/coq:latest` image (or more succinctly `coqorg/coq`) always refers to the latest *stable* version of Coq.
