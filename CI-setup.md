@@ -43,7 +43,7 @@ For comprehensive documentation on GitLab CI, see the following pages:
 
 * The default working directory of the Docker-Coq images is
   `/home/coq`.
-* If you need to install some dependencies, make sure to:
+* If you need to install some Debian/APT dependencies, make sure to:
   * Run `sudo apt-get update -y -q` before installing packages with:  
     `sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -q …`
     (because the APT cache has been cleaned in the published images)
@@ -51,6 +51,13 @@ For comprehensive documentation on GitLab CI, see the following pages:
     apt-get update -y -q && opam depext -i -y conf-gmp.1`)
   * Also, run `opam update -y` before installing OPAM packages with
     `opam install -y …`
+* If your project contains some `project-name.opam` file specifying
+  its OPAM dependencies, you should adapt the templates above as follows:
+  * Replace the line `opam install -y -v -j ${NJOBS} coq-mathcomp-ssreflect`
+    with:  
+    `( opam pin add -n -k path project-name . && opam install -y -v -j "${NJOBS}" --deps-only project-name )`
+  * Replace the line `( coq_makefile -f _CoqProject -o Makefile && make -j ${NJOBS} && make install )` with:  
+    `opam install -y -v -j "${NJOBS}" project-name`.
 * The Docker-Coq images contain the following environment variables:
   * `NJOBS`: `"2"`,
   * `COMPILER`: default switch name,
