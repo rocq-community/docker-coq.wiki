@@ -55,9 +55,9 @@ For comprehensive documentation on GitLab CI, see the following pages:
 * If you need to install some **OPAM dependencies** and your project contains some file **`project-name.opam`** specifying them, you should adapt the templates above as follows:
   * Replace the line `opam install -y -v -j ${NJOBS} coq-mathcomp-ssreflect`
     with:  
-    `( opam pin add -n -k path project-name . && opam install -y -v -j "${NJOBS}" --deps-only project-name )`
+    `( opam pin add -n -k path project-name . && opam install -y -v -j ${NJOBS} --deps-only project-name )`
   * Replace the line `( coq_makefile -f _CoqProject -o Makefile && make -j ${NJOBS} && make install )` with:  
-    `opam install -y -v -j "${NJOBS}" project-name`.
+    `opam install -y -v -j ${NJOBS} project-name`.
 * The Docker-Coq images contain the following **environment variables**:
   * `NJOBS`: `"2"`,
   * `COMPILER`: default switch name,
