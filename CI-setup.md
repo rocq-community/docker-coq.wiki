@@ -20,7 +20,9 @@ committed among the sources.
 For additional documentation on using Docker with Travis CI, see
 e.g. [this page](https://docs.travis-ci.com/user/docker/).
 
-Also, you might be interested in the [coq-community project templates](https://github.com/coq-community/manifesto/tree/master/templates#readme), which incorporate a template to generate a Travis CI configuration with docker-coq + opam as well as Nix.
+Also, you might want to take a look at the [coq-community project templates](https://github.com/coq-community/manifesto/tree/master/templates#readme), which incorporate a template to generate a Travis CI configuration with docker-coq + opam as well as Nix.
+
+Finally, you may be interested in [Guillaume Claret](https://github.com/clarus/)'s blog article [Continuous testing for Coq projects](http://coq-blog.clarus.me/continuous-testing-for-coq-projects.html), which describes a complete Travis CI configuration for a typical Coq project, endowed with a `.opam` conf file.
 
 ## GitLab CI config
 
@@ -70,6 +72,8 @@ For comprehensive documentation on GitLab CI, see the following pages:
   [CLI usage](./CLI-usage#selecting-the-version-of-coq-and-ocaml).
 
 ## Related links
+
+* See also [Guillaume Claret](https://github.com/clarus/)'s blog article [Continuous testing for Coq projects](http://coq-blog.clarus.me/continuous-testing-for-coq-projects.html) (Travis CI config + **`.opam`** file).
 
 * Some additional examples of templates using both [Nix](https://github.com/coq-community/manifesto/wiki/Continuous-Integration-with-Nix) and the [docker-coq-travis-ci-demo-1](https://github.com/erikmd/docker-coq-travis-ci-demo-1) setup, are available in the **[`templates/`](https://github.com/coq-community/manifesto/tree/master/templates)** directory of the [coq-community/manifesto](https://github.com/coq-community/manifesto/) repository.
 * If your project under test relies on **[math-comp](https://github.com/math-comp/math-comp)**, you might be interested in using the [mathcomp/mathcomp](https://hub.docker.com/r/mathcomp/mathcomp) or [mathcomp/mathcomp-dev](https://hub.docker.com/r/mathcomp/mathcomp-dev) Docker images, which contain the opam package `coq-mathcomp-character` and its dependencies prebuilt.
