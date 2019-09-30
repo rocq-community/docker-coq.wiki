@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Time-stamp: <2018-10-31 15:43:45 CET, Erik Martin-Dorel>
+# Time-stamp: <2019-10-01 00:25:24 CEST, Erik Martin-Dorel>
 #=========================================================
 # Installing Docker under Debian stable or Ubuntu >= 16.04
 #=========================================================
@@ -10,7 +10,7 @@ sudo apt-get install \
   apt-transport-https \
   ca-certificates \
   curl \
-  gnupg2 \
+  gnupg-agent \
   software-properties-common
 curl -fsSL \
   https://download.docker.com/linux/$(. /etc/os-release; echo "$ID")/gpg | sudo apt-key add -
@@ -21,4 +21,4 @@ sudo add-apt-repository \
   "deb [arch=amd64] https://download.docker.com/linux/$(. /etc/os-release; echo "$ID") \
   $(lsb_release -cs) stable"
 sudo apt-get update
-sudo apt-get install docker-ce
+sudo apt-get install docker-ce docker-ce-cli containerd.io
