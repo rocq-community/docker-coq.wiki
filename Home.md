@@ -26,8 +26,8 @@ For convenience, some synonymous image tags are also provided (e.g., `coqorg/coq
 
 ## [Supported tags](https://hub.docker.com/r/coqorg/coq/tags/)
 
-| coq image tags | default switch | secondary switch | opam packages |
-| -------------- | -------------- | ---------------- | ------------- |
+| coq tags | default switch | 2ary switch | opam packages |
+| -------- | -------------- | ----------- | ------------- |
 | dev | 4.05.0 | 4.07.1+flambda | opam-depext, coq, coq-bignums |
 | latest = 8.10 = 8.10.0 | 4.05.0 | 4.07.1+flambda | opam-depext, coq, coq-bignums |
 | 8.9 = 8.9.1 | 4.05.0 | 4.07.1+flambda | opam-depext, coq, coq-bignums |
