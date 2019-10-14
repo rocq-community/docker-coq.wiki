@@ -62,6 +62,7 @@ For comprehensive documentation on GitLab CI, see the following pages:
     `opam install -y -v -j ${NJOBS} project-name`.
 * The Docker-Coq images contain the following **environment variables**:
   * `NJOBS`: `"2"`,
+  * `OPAM_VERSION`: self-explanatory,
   * `COMPILER`: default switch name,
   * `COMPILER_EDGE`: secondary switch name (if applicable),
   * `COQ_VERSION`: self-explanatory,
