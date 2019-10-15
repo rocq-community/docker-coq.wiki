@@ -29,14 +29,12 @@ For convenience, some synonymous image tags are also provided (e.g., `coqorg/coq
 | coq tags | default switch | 2ary switch | opam packages |
 | -------- | -------------- | ----------- | ------------- |
 | dev | 4.05.0 | 4.07.1+flambda | opam-depext, coq, coq-bignums |
-| latest = 8.10 = 8.10.0 **(*)** | 4.05.0 | 4.07.1+flambda | opam-depext, coq, coq-bignums |
+| latest = 8.10 = 8.10.0 | 4.05.0 | 4.07.1+flambda | opam-depext, coq, coq-bignums |
 | 8.9 = 8.9.1 | 4.05.0 | 4.07.1+flambda | opam-depext, coq, coq-bignums |
 | 8.8 = 8.8.2 | 4.05.0 | 4.07.1+flambda | opam-depext, coq, coq-bignums |
 | 8.7 = 8.7.2 | 4.05.0 | 4.07.1+flambda | opam-depext, coq, coq-bignums |
 | 8.6 = 8.6.1 | 4.02.3 | | opam-depext, coq, coq-bignums |
 | 8.5 = 8.5.3 | 4.02.3 | | opam-depext, coq |
 | 8.4 = 8.4.6 | 4.02.3 | | opam-depext, coq |
-
-**(*)** the build of `coqorg/coq:8.10.0` is currently pending, see [coq/bignums#24](https://github.com/coq/bignums/issues/24)
 
 **Note:** The switches identifiers are available as *environment variables* in the images, see the related [CI setup / Remarks](https://github.com/coq-community/docker-coq/wiki/CI-setup#remarks) section.
