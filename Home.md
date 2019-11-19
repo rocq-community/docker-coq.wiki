@@ -16,11 +16,15 @@ All images have `coq` as default user with UID = GID = 1000, along with `sudo` p
 
 Relying on the OCaml package manager [opam 2.0](https://opam.ocaml.org/doc/Manual.html), Coq is installed in *two* opam switches (resp. in a single opam switch for Coq ≤ 8.6).
 
-A Docker image is provided for both:
-- the **development version** of Coq (nightly build from 00:15 UTC+2) *via* `coqorg/coq:dev`,
+A Docker image is provided for:
+- the **development version** of Coq (nightly built from 00:00 Paris Time) *via* `coqorg/coq:dev`,
+- if applicable, the **alpha version** of Coq (nightly built from 01:00 Paris Time) *via* `coqorg/coq:…-alpha`,
 - the **last patchlevel of each release** (since Coq 8.4.6) *via* `coqorg/coq:$VERSION`.
 
-By convention, the `coqorg/coq:latest` image (or more succinctly `coqorg/coq`) always refers to the latest *stable* version of Coq.
+The **commit reference associated to the `coqorg/coq:dev` image** is given by a Docker label `org.label-schema.vcs-ref`, mentioned in the [Docker Hub tags explorer](https://hub.docker.com/r/coqorg/coq/tags), in the [MicroBadger website](https://microbadger.com/images/coqorg/coq:dev) and it is automatically extracted in this badge: [![dev commit](https://images.microbadger.com/badges/commit/coqorg/coq:dev.svg)](https://github.com/coq/coq/commits "Commit hash of the dev image")
+
+
+By convention, the `coqorg/coq:latest` image (or more succinctly `coqorg/coq`) always refers to the **latest stable version** of Coq.
 
 For convenience, some synonymous image tags are also provided (e.g., `coqorg/coq:8.4` for `coqorg/coq:8.4.6`) as summarized in the table below.
 
