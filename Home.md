@@ -43,6 +43,6 @@ For convenience, some synonymous image tags are also provided (e.g., `coqorg/coq
 | 8.5 = 8.5.3 | 4.02.3 | | opam-depext, coq |
 | 8.4 = 8.4.6 | 4.02.3 | | opam-depext, coq |
 
-**Remark:** `coqorg/coq:8.11` currently points to a Docker image for `coq.8.11+alpha`, nightly rebuilt from the [`v8.11`](https://github.com/coq/coq/tree/v8.11) branch of Coq [using Dune](https://github.com/coq/coq/blob/v8.11/coq.opam#L23), so this pre-release image could behave differently w.r.t. other stable Docker images (in particular, lack of support for `native_compute`).
+**(\*) Remark:** `coqorg/coq:8.11` currently points to a Docker image for `coq.8.11+alpha`, nightly rebuilt from the [`v8.11`](https://github.com/coq/coq/tree/v8.11) branch of Coq [using Dune](https://github.com/coq/coq/blob/v8.11/coq.opam#L23), so this pre-release image could behave differently w.r.t. other stable Docker images (in particular, lack of support for `native_compute`).
 
 **Note:** The switches identifiers are available as *environment variables* in the images, see the related [CI setup / Remarks](https://github.com/coq-community/docker-coq/wiki/CI-setup#remarks) section.
