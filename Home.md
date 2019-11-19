@@ -21,7 +21,7 @@ A Docker image is provided for:
 - if applicable, the **alpha version** of Coq (nightly built from 01:00 Paris Time) *via* `coqorg/coq:…-alpha`,
 - the **last patchlevel of each release** (since Coq 8.4.6) *via* `coqorg/coq:$VERSION`.
 
-The **commit reference associated to the `coqorg/coq:dev` image** is given by a Docker label `org.label-schema.vcs-ref`, mentioned in the [Docker Hub tags explorer](https://hub.docker.com/r/coqorg/coq/tags), in the [MicroBadger website](https://microbadger.com/images/coqorg/coq:dev) and it is automatically extracted in this badge: [![dev commit](https://images.microbadger.com/badges/commit/coqorg/coq:dev.svg)](https://github.com/coq/coq/commits "Commit hash of the dev image")
+The **commit reference associated to `coqorg/coq:dev`** is given by a Docker label `org.label-schema.vcs-ref`, mentioned in the [Docker Hub tags explorer](https://hub.docker.com/r/coqorg/coq/tags), in the [MicroBadger website](https://microbadger.com/images/coqorg/coq:dev) and it is automatically extracted in this badge: [![dev commit](https://images.microbadger.com/badges/commit/coqorg/coq:dev.svg)](https://github.com/coq/coq/commits "Commit hash of the dev image")
 
 
 By convention, the `coqorg/coq:latest` image (or more succinctly `coqorg/coq`) always refers to the **latest stable version** of Coq.
