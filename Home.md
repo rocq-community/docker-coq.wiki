@@ -1,4 +1,5 @@
 # Docker-Coq images
+[![automated](https://img.shields.io/docker/automated/coqorg/coq.svg)](https://hub.docker.com/r/coqorg/coq "Automated build on Docker Hub")
 
 This [GitHub repository](https://github.com/coq-community/docker-coq)
 contains definitions of [Docker](https://www.docker.com/) images of
