@@ -24,7 +24,7 @@ A Docker image is provided for:
 
 The **commit reference associated to `coqorg/coq:dev`** is given by a Docker label `org.label-schema.vcs-ref`, mentioned in the [Docker Hub tags explorer](https://hub.docker.com/r/coqorg/coq/tags), in the [MicroBadger website](https://microbadger.com/images/coqorg/coq:dev) and it is automatically extracted in this badge: [![dev commit](https://images.microbadger.com/badges/commit/coqorg/coq:dev.svg)](https://github.com/coq/coq/commits "Commit hash of the dev image")
 
-By convention, the **`coqorg/coq:latest`** image (or more succinctly `coqorg/coq`) always refers to the **latest stable version** of Coq: [![latest image](https://images.microbadger.com/badges/version/coqorg/coq.svg)](https://hub.docker.com/r/coqorg/coq "coqorg/coq:latest")
+By convention, the **`coqorg/coq:latest` image** (or more succinctly `coqorg/coq`) always refers to the **latest stable version** of Coq: [![latest image](https://images.microbadger.com/badges/version/coqorg/coq.svg)](https://hub.docker.com/r/coqorg/coq "coqorg/coq:latest")
 
 For convenience, some synonymous image tags are also provided (e.g., `coqorg/coq:8.4` for `coqorg/coq:8.4.6`) as summarized in the table below.
 
