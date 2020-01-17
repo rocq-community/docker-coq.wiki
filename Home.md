@@ -11,7 +11,7 @@ The content of these images is summarized below. Details regarding the
 use of these images are provided in the [CI setup](./CI-setup) and
 [CLI usage](./CLI-usage) pages.
 
-The Docker-Coq images are based on [Debian 10 Slim](https://hub.docker.com/_/debian/) and contain 15 essential APT packages (specified in the [Dockerfile from the GitHub docker-base repository](https://github.com/coq-community/docker-base/blob/master/Dockerfile#L7-L24)).
+The Docker-Coq images are based on [Debian 10 Slim](https://hub.docker.com/_/debian/) and contain 16 essential APT packages (specified in the [Dockerfile from the GitHub docker-base repository](https://github.com/coq-community/docker-base/blob/master/Dockerfile#L7-L25)).
 
 All images have `coq` as default user with UID = GID = 1000, along with `sudo` permissions.  
 
