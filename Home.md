@@ -49,4 +49,4 @@ For convenience, some synonymous image tags are also provided (e.g., `coqorg/coq
 -->
 
 **Note:** The switches identifiers are available as *environment variables* in the images, see the related [CI setup / Remarks](https://github.com/coq-community/docker-coq/wiki/CI-setup#remarks) section.  
-In particular, if you use a Coq ≥ 8.7 image and wish to always test your project with the (more recent) secondary switch, you may want to run `opam switch \$COMPILER_EDGE; eval \$(opam env)` in your CI script, rather than hard-coding the switch identifier `4.07.1+flambda` (see also [that line in the Travis CI template](https://github.com/erikmd/docker-coq-travis-ci-demo-1/blob/master/.travis.yml#L31)).
+In particular, if you use a Coq ≥ 8.7 image and wish to always test your project with the (more recent) secondary switch, you may want to run `opam switch \$COMPILER_EDGE; eval \$(opam env)` in your CI script, rather than hard-coding the switch identifier `4.07.1+flambda` (see also [that line in the Travis CI template](https://github.com/erikmd/docker-coq-travis-ci-demo-1/blob/9bbbe7f8801aa349d58de4842b0651906108ac69/.travis.yml#L34)).
