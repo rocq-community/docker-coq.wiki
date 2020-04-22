@@ -45,6 +45,11 @@ For comprehensive documentation on GitLab CI, see the following pages:
 
 * The **default working directory** of the Docker-Coq images is
   `/home/coq`.
+* The images are run with `coq` as default user with UID = GID = 1000
+  (along with `sudo` permissions).
+  If this UID does not match that of your CI provider environment,
+  you may want to change the permissions of the cloned working directory
+  at the beginning of the script, e.g. by doing `sudo chown -R coq:coq .`
 * If you need to install some **Debian/APT dependencies**, make sure to:
   * Run `sudo apt-get update -y -q` before installing packages with:  
     `sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -q …`
