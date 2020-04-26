@@ -18,9 +18,7 @@
 ## Under GNU/Linux (amd64)
 
 To install **Docker CE**, you can follow the
-[installation instructions from the official documentation](https://docs.docker.com/install/#supported-platforms)
-or (for Debian stable or Ubuntu ≥ 16.04) directly execute this script:
-[bin/install-docker.sh](./bin/install-docker.sh)
+[installation instructions from the official documentation](https://docs.docker.com/engine/install/).
 
 ## Under macOS
 
