@@ -15,7 +15,7 @@
 <!-- markdown-toc end -->
 # Installing Docker
 
-## Under GNU/Linux (amd64)
+## Under GNU/Linux
 
 To install **Docker CE**, you can follow the
 [installation instructions from the official documentation](https://docs.docker.com/engine/install/).
