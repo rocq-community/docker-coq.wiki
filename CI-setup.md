@@ -6,9 +6,23 @@ In particular, it is not needed anymore to recompile Coq at each
 test-build, and it is possible to install additional APT or OPAM
 packages using `sudo apt-get` or `opam`.
 
+## GitHub Actions config
+
+A **GitHub container action** (compatible with docker-coq) is available at:
+
+* <https://github.com/marketplace/actions/docker-coq-action>
+
+along with an example **workflow**:
+
+* <https://github.com/erikmd/docker-coq-github-action-demo>
+
+For comprehensive documentation on GitHub Actions, see the following page:
+
+* <https://help.github.com/en/actions>
+
 ## Travis CI config
 
-The following two repos contain some Travis CI configuration template:
+The following two repos contain some **Travis CI** configuration template:
 
 1. <https://github.com/erikmd/docker-coq-travis-ci-demo-1>
 2. <https://github.com/erikmd/docker-coq-travis-ci-demo-2>
@@ -26,7 +40,7 @@ Finally, you may be interested in [Guillaume Claret](https://github.com/clarus/)
 
 ## GitLab CI config
 
-The following two repos contain some GitLab CI configuration template:
+The following two repos contain some **GitLab CI** configuration template:
 
 1. <https://gitlab.com/erikmd/docker-coq-gitlab-ci-demo-1>
 2. <https://gitlab.com/erikmd/docker-coq-gitlab-ci-demo-2>
