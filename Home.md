@@ -33,7 +33,7 @@ For convenience, some synonymous image tags are also provided (e.g., `coqorg/coq
 | coq tags | default switch | 2ary switch | opam packages |
 | -------- | -------------- | ----------- | ------------- |
 | dev | 4.05.0 | 4.07.1+flambda | opam-depext, coq, coq-bignums |
-| latest = 8.11 = 8.11.1 | 4.05.0 | 4.07.1+flambda | opam-depext, coq, coq-bignums |
+| latest = 8.11 = 8.11.2 | 4.05.0 | 4.07.1+flambda | opam-depext, coq, coq-bignums |
 | 8.10 = 8.10.2 | 4.05.0 | 4.07.1+flambda | opam-depext, coq, coq-bignums |
 | 8.9 = 8.9.1 | 4.05.0 | 4.07.1+flambda | opam-depext, coq, coq-bignums |
 | 8.8 = 8.8.2 | 4.05.0 | 4.07.1+flambda | opam-depext, coq, coq-bignums |
