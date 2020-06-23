@@ -33,7 +33,7 @@ For convenience, some synonymous image tags are also provided (e.g., `coqorg/coq
 | coq tags | default switch | 2ary switch | opam packages |
 | -------- | -------------- | ----------- | ------------- |
 | dev | 4.05.0 | 4.07.1+flambda | opam-depext, coq, coq-bignums |
-| 8.12 = 8.12-alpha **(\*)** | 4.05.0 | 4.07.1+flambda | opam-depext, coq, coq-bignums |
+| 8.12 = 8.12-beta1 | 4.05.0 | 4.07.1+flambda | opam-depext, coq, coq-bignums |
 | latest = 8.11 = 8.11.2 | 4.05.0 | 4.07.1+flambda | opam-depext, coq, coq-bignums |
 | 8.10 = 8.10.2 | 4.05.0 | 4.07.1+flambda | opam-depext, coq, coq-bignums |
 | 8.9 = 8.9.1 | 4.05.0 | 4.07.1+flambda | opam-depext, coq, coq-bignums |
@@ -43,7 +43,7 @@ For convenience, some synonymous image tags are also provided (e.g., `coqorg/coq
 | 8.5 = 8.5.3 | 4.02.3 | | opam-depext, coq |
 | 8.4 = 8.4.6 | 4.02.3 | | opam-depext, coq |
 
-**(\*) Remark:** `coqorg/coq:8.12` currently points to a Docker image for `coq.8.12+alpha`, nightly rebuilt from the [`v8.12`](https://github.com/coq/coq/tree/v8.12) branch of Coq.
+<!-- 8.12 = 8.12-alpha **(\*)** : **(\*) Remark:** `coqorg/coq:8.12` currently points to a Docker image for `coq.8.12+alpha`, nightly rebuilt from the [`v8.12`](https://github.com/coq/coq/tree/v8.12) branch of Coq. -->
 
 <!-- OLD TEXT: [using Dune](https://github.com/coq/coq/blob/v8.11/coq.opam#L23), so this pre-release image could behave differently w.r.t. other stable Docker images (in particular, lack of support for `native_compute`). -->
 
