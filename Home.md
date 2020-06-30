@@ -1,5 +1,4 @@
 # Docker-Coq images
-[![automated](https://img.shields.io/docker/automated/coqorg/coq.svg)](https://hub.docker.com/r/coqorg/coq "Automated build on Docker Hub")
 
 This [GitHub repository](https://github.com/coq-community/docker-coq)
 contains definitions of [Docker](https://www.docker.com/) images of
@@ -18,8 +17,8 @@ All images have `coq` as default user with UID = GID = 1000, along with `sudo` p
 Relying on the OCaml package manager [opam 2.0](https://opam.ocaml.org/doc/Manual.html), Coq is installed in *two* opam switches (resp. in a single opam switch for Coq ≤ 8.6).
 
 A Docker image is provided for:
-- the **development version** of Coq (nightly built from 00:00 Paris Time) *via* `coqorg/coq:dev`,
-- if applicable, the **alpha version** of Coq (nightly built from 01:00 Paris Time) *via* `coqorg/coq:…-alpha`,
+- the **development version** of Coq (nightly built from 00:00 UTC) *via* `coqorg/coq:dev`,
+- if applicable, the **alpha version** of Coq (nightly built from 00:00 UTC) *via* `coqorg/coq:…-alpha`,
 - the **last patchlevel of each release** (since Coq 8.4.6) *via* `coqorg/coq:$VERSION`.
 
 The **commit reference associated to `coqorg/coq:dev`** is given by a Docker label `org.label-schema.vcs-ref`, mentioned in the [Docker Hub tags explorer](https://hub.docker.com/r/coqorg/coq/tags), in the [MicroBadger website](https://microbadger.com/images/coqorg/coq:dev) and it is automatically extracted in this badge: [![dev commit](https://images.microbadger.com/badges/commit/coqorg/coq:dev.svg)](https://github.com/coq/coq/commits "Commit hash of the dev image")
@@ -28,8 +27,23 @@ By convention, the **`coqorg/coq:latest` image** (or more succinctly `coqorg/coq
 
 For convenience, some synonymous image tags are also provided (e.g., `coqorg/coq:8.4` for `coqorg/coq:8.4.6`) as summarized in the table below.
 
-## [Supported tags](https://hub.docker.com/r/coqorg/coq/tags/)
+## Supported tags
 
+[![Docker Hub package][dockerhub-badge]][dockerhub-link]
+
+[dockerhub-badge]: https://img.shields.io/badge/tags%20on-docker%20hub-blue.svg
+[dockerhub-link]: https://hub.docker.com/r/coqorg/coq#supported-tags "Supported tags on Docker Hub"
+
+Summary of the provided features:
+
+* See the remarks above for details on the semantics of `coqorg/coq:dev` and `coqorg/coq:latest`.
+* Images for `8.4 ≤ coq ≤ 8.6` are only available with ocaml `4.02.3`.
+* Images for `coq ≥ 8.7` are available with ocaml `4.05.0` (default switch) and `4.07.1+flambda` (`$COMPILER_EDGE` switch).
+* Separate images for `coq ≥ 8.8` are also provided with ocaml `4.09.1+flambda` (they are single-switch images).
+* All images contain `opam-depext` and a pinned version of the opam packages `ocamlfind`, `dune`, `num`, and `coq`.
+* Images for `coq ≥ 8.6` also contain the opam package `coq-bignums` (which was otherwise part of coq's stdlib for `8.4 ≤ coq ≤ 8.5`).
+
+<!--
 | coq tags | default switch | 2ary switch | opam packages |
 | -------- | -------------- | ----------- | ------------- |
 | dev | 4.05.0 | 4.07.1+flambda | opam-depext, coq, coq-bignums |
@@ -42,6 +56,7 @@ For convenience, some synonymous image tags are also provided (e.g., `coqorg/coq
 | 8.6 = 8.6.1 | 4.02.3 | | opam-depext, coq, coq-bignums |
 | 8.5 = 8.5.3 | 4.02.3 | | opam-depext, coq |
 | 8.4 = 8.4.6 | 4.02.3 | | opam-depext, coq |
+-->
 
 <!-- 8.12 = 8.12-alpha **(\*)** : **(\*) Remark:** `coqorg/coq:8.12` currently points to a Docker image for `coq.8.12+alpha`, nightly rebuilt from the [`v8.12`](https://github.com/coq/coq/tree/v8.12) branch of Coq. -->
 
