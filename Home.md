@@ -3,14 +3,16 @@
 This [GitHub repository](https://github.com/coq-community/docker-coq)
 contains definitions of [Docker](https://www.docker.com/) images of
 the [Coq](https://github.com/coq/coq) proof assistant. These images
-are automatically built and stored in the [Docker Hub coqorg/coq
-repository](https://hub.docker.com/r/coqorg/coq/).
+are automatically
+[built by GitLab CI](https://gitlab.com/coq-community/docker-coq)
+and stored in the
+[Docker Hub coqorg/coq repository](https://hub.docker.com/r/coqorg/coq).
 
 The content of these images is summarized below. Details regarding the
 use of these images are provided in the [CI setup](./CI-setup) and
 [CLI usage](./CLI-usage) pages.
 
-The Docker-Coq images are based on [Debian 10 Slim](https://hub.docker.com/_/debian/) and contain 16 essential APT packages (specified in the [Dockerfile from the GitHub docker-base repository](https://github.com/coq-community/docker-base/blob/master/base/single/Dockerfile#L12-L30)).
+The Docker-Coq images are based on [Debian 10 Slim](https://hub.docker.com/_/debian) and contain 16 essential APT packages (specified in the [Dockerfile from the GitHub docker-base repository](https://github.com/coq-community/docker-base/blob/master/base/single/Dockerfile#L12-L30)).
 
 All images have `coq` as default user with UID = GID = 1000, along with `sudo` permissions.  
 
