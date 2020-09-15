@@ -13,7 +13,7 @@
     - [Tip: building a project on the host with a dockerized Coq](#tip-building-a-project-on-the-host-with-a-dockerized-coq)
 
 <!-- markdown-toc end -->
-# Installing Docker
+# [Installing Docker](https://docs.docker.com/get-docker/)
 
 ## Under GNU/Linux
 
