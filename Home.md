@@ -63,14 +63,14 @@ From 7 December 2020 (when [PR #7](https://github.com/coq-community/docker-coq/p
 
 ```
 * $COQ_VERSION: $OCAML_VERSION
-* Coq dev: 4.05 4.07-flambda 4.10-flambda 4.11-flambda
-* Coq 8.13: 4.05 4.07-flambda 4.10-flambda 4.11-flambda
-* Coq 8.12: 4.05 4.07-flambda 4.10-flambda 4.11-flambda
-* Coq 8.11: 4.05 4.07-flambda 4.10-flambda 4.11-flambda
-* Coq 8.10: 4.05 4.07-flambda 4.08-flambda 4.09-flambda
-* Coq 8.9: 4.05 4.07-flambda 4.08-flambda 4.09-flambda
-* Coq 8.8: 4.05 4.07-flambda 4.08-flambda 4.09-flambda
-* Coq 8.7: 4.05 4.07-flambda 4.08-flambda 4.09-flambda
+* Coq dev: 4.05, 4.07-flambda, 4.10-flambda, 4.11-flambda
+* Coq 8.13: 4.05, 4.07-flambda, 4.10-flambda, 4.11-flambda
+* Coq 8.12: 4.05, 4.07-flambda, 4.10-flambda, 4.11-flambda
+* Coq 8.11: 4.05, 4.07-flambda, 4.10-flambda, 4.11-flambda
+* Coq 8.10: 4.05, 4.07-flambda, 4.08-flambda, 4.09-flambda
+* Coq 8.9: 4.05, 4.07-flambda, 4.08-flambda, 4.09-flambda
+* Coq 8.8: 4.05, 4.07-flambda, 4.08-flambda, 4.09-flambda
+* Coq 8.7: 4.05, 4.07-flambda, 4.08-flambda, 4.09-flambda
 * Coq 8.6: 4.02
 * Coq 8.5: 4.02
 * Coq 8.4: 4.02
