@@ -76,6 +76,10 @@ From 7 December 2020 (when [PR #7](https://github.com/coq-community/docker-coq/p
 * Coq 8.4: 4.02
 ```
 
+You can [browse the corresponding images on Docker Hub](https://hub.docker.com/r/coqorg/coq/tags) to see their labels, or click on the badge below and follow the "Supported tags and respective `Dockerfile` links" to obtain the source Dockerfiles.
+
+[![Docker Hub package][dockerhub-badge]][dockerhub-link]
+
 <!--
 | coq tags | default switch | 2ary switch | opam packages |
 | -------- | -------------- | ----------- | ------------- |
