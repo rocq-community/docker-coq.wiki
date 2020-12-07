@@ -39,11 +39,42 @@ For convenience, some synonymous image tags are also provided (e.g., `coqorg/coq
 Summary of the provided features:
 
 * See the remarks above for details on the semantics of `coqorg/coq:dev` and `coqorg/coq:latest`.
+
+Up to 7 December 2020 (before [PR #7](https://github.com/coq-community/docker-coq/pull/7) is merged):
+
+* All images contain `opam-depext` and a pinned version of the opam packages `ocamlfind`, `dune`, `num`, and `coq`.
+* Images for `coq ≥ 8.6` also contain the opam package `coq-bignums` (which was otherwise part of coq's stdlib for `8.4 ≤ coq ≤ 8.5`).
 * Images for `8.4 ≤ coq ≤ 8.6` are only available with ocaml `4.02.3`.
 * Images for `coq ≥ 8.7` are available with ocaml `4.05.0` (default switch) and `4.07.1+flambda` (`$COMPILER_EDGE` switch).
 * Separate images for `coq ≥ 8.8` are also provided with ocaml `4.09.1+flambda` (they are single-switch images).
+
+From 7 December 2020 (when [PR #7](https://github.com/coq-community/docker-coq/pull/7) will be deployed):
+
 * All images contain `opam-depext` and a pinned version of the opam packages `ocamlfind`, `dune`, `num`, and `coq`.
 * Images for `coq ≥ 8.6` also contain the opam package `coq-bignums` (which was otherwise part of coq's stdlib for `8.4 ≤ coq ≤ 8.5`).
+* Images for `coq ≥ 8.5` also contain the opam package `coq-native` (see the [CEP 48](https://github.com/coq/ceps/blob/master/text/048-packaging-coq-native.md#readme) for details).
+* The naming convention for all images is: **`coqorg/coq:$COQ_VERSION-ocaml-$OCAML_VERSION`** where:
+  * `$COQ_VERSION` is a two-places version number (e.g., `8.13`) or `dev`.
+  * `$OCAML_VERSION` is among `4.02`, `4.05`, `4.07-flambda`, `4.08-flambda`, `4.09-flambda`, `4.10-flambda`, 4.11-flambda`,
+  * depending on `$COQ_VERSION`, according to the correspondence below.
+* If `-ocaml-$OCAML_VERSION` is omitted:
+  * Before 14 December 2020, the **"default tag"** will refer to a dual-switch image (with 4.05.0, 4.07.1+flambda).
+  * From 14 December 2020, the **"default tag"** will be a synonymous tag for `coqorg/coq:$COQ_VERSION-ocaml-4.07-flambda` (for Coq ≥ 8.7).
+
+```
+* ${COQ_VERSION}: ${OCAML_VERSION}s
+* Coq dev: 4.05 4.07-flambda 4.10.1-flambda 4.11.1-flambda
+* Coq 8.13.dev: 4.05 4.07-flambda 4.10.1-flambda 4.11.1-flambda
+* Coq 8.12.1: 4.05.0 4.07.1-flambda 4.10.1-flambda 4.11.1-flambda
+* Coq 8.11.2: 4.05.0 4.07.1-flambda 4.10.1-flambda 4.11.1-flambda
+* Coq 8.10.2: 4.05.0 4.07.1-flambda 4.08.1-flambda 4.09.1-flambda
+* Coq 8.9.1: 4.05.0 4.07.1-flambda 4.08.1-flambda 4.09.1-flambda
+* Coq 8.8.2: 4.05.0 4.07.1-flambda 4.08.1-flambda 4.09.1-flambda
+* Coq 8.7.2: 4.05.0 4.07.1-flambda 4.08.1-flambda 4.09.1-flambda
+* Coq 8.6.1: 4.02.3
+* Coq 8.5.3: 4.02.3
+* Coq 8.4.6: 4.02.3
+```
 
 <!--
 | coq tags | default switch | 2ary switch | opam packages |
@@ -64,5 +95,5 @@ Summary of the provided features:
 
 <!-- OLD TEXT: [using Dune](https://github.com/coq/coq/blob/v8.11/coq.opam#L23), so this pre-release image could behave differently w.r.t. other stable Docker images (in particular, lack of support for `native_compute`). -->
 
-**Note:** The switches identifiers are available as *environment variables* in the images, see the related [CI setup / Remarks](https://github.com/coq-community/docker-coq/wiki/CI-setup#remarks) section.  
-In particular, if you use a Coq ≥ 8.7 image and wish to always test your project with the (more recent) secondary switch, you may want to run `opam switch \$COMPILER_EDGE; eval \$(opam env)` in your CI script, rather than hard-coding the switch identifier `4.07.1+flambda` (see also [that line in the Travis CI template](https://github.com/erikmd/docker-coq-travis-ci-demo-1/blob/9bbbe7f8801aa349d58de4842b0651906108ac69/.travis.yml#L34)).
+<!-- OLD TEXT: **Note:** The switches identifiers are available as *environment variables* in the images, see the related [CI setup / Remarks](https://github.com/coq-community/docker-coq/wiki/CI-setup#remarks) section.  
+In particular, if you use a Coq ≥ 8.7 image and wish to always test your project with the (more recent) secondary switch, you may want to run `opam switch \$COMPILER_EDGE; eval \$(opam env)` in your CI script, rather than hard-coding the switch identifier `4.07.1+flambda` (see also [that line in the Travis CI template](https://github.com/erikmd/docker-coq-travis-ci-demo-1/blob/9bbbe7f8801aa349d58de4842b0651906108ac69/.travis.yml#L34)). -->
