@@ -76,6 +76,18 @@ From 7 December 2020 (when [PR #7](https://github.com/coq-community/docker-coq/p
 * Coq 8.4: 4.02
 ```
 
+The policy for choosing these OCaml versions (which has been discussed in [#12](https://github.com/coq-community/docker-coq/issues/12#issuecomment-707165691)) can be phrased as follows.
+
+Each Coq version will be prebuilt with:
+
+* OCaml *4.05.0* (which is to date, *the minimal version supported* by any Coq ≥ 8.10),
+* OCaml *4.07.1+flambda*, which has been widely tested up to now (see e.g. [this post](https://coq.discourse.group/t/install-notes-on-ocaml-versions-and-coq-configuration/713)) and is compatible with each Coq since 8.7,
+* The last two compatible OCaml versions (namely for Coq 8.12.1: OCaml *4.10.1+flambda* and *4.11.1+flambda*),
+
+which allows us to limit the number of Docker-Coq image variants of a given Coq release to four different OCaml versions.
+
+Docker-Coq thus tracks *the last two compatible versions of OCaml for each Coq version*, so **the ante-penultimate compatible OCaml won't be available anymore if a new OCaml is released and compatible with this Coq version**.
+
 You can [browse the corresponding images on Docker Hub](https://hub.docker.com/r/coqorg/coq/tags) to see their labels, or click on the badge below and follow the "Supported tags and respective `Dockerfile` links" to obtain the source Dockerfiles.
 
 [![Docker Hub package][dockerhub-badge]][dockerhub-link]
