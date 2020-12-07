@@ -62,7 +62,7 @@ From 7 December 2020 (when [PR #7](https://github.com/coq-community/docker-coq/p
   * From 14 December 2020, the **"default tag"** will be a synonymous tag for `coqorg/coq:$COQ_VERSION-ocaml-4.07-flambda` (for Coq ≥ 8.7).
 
 ```
-* ${COQ_VERSION}: ${OCAML_VERSION}s
+* $COQ_VERSION: $OCAML_VERSION
 * Coq dev: 4.05 4.07-flambda 4.10.1-flambda 4.11.1-flambda
 * Coq 8.13.dev: 4.05 4.07-flambda 4.10.1-flambda 4.11.1-flambda
 * Coq 8.12.1: 4.05.0 4.07.1-flambda 4.10.1-flambda 4.11.1-flambda
