@@ -80,7 +80,7 @@ The **policy for choosing these OCaml versions** (which has been discussed in [#
 
 Each Coq version will be prebuilt with:
 
-* OCaml 4.05.0 (which is to date, *the minimal version supported* by any Coq ≥ 8.10),
+* OCaml 4.05.0 (which is to date, the **minimal version** supported by any Coq ≥ 8.10),
 * OCaml 4.07.1+flambda, which has been widely tested up to now (see e.g. [this post](https://coq.discourse.group/t/install-notes-on-ocaml-versions-and-coq-configuration/713)) and is compatible with each Coq since 8.7,
 * The last two compatible OCaml versions (namely for Coq 8.12.1: OCaml 4.10.1+flambda and 4.11.1+flambda),
 
