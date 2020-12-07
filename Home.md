@@ -55,7 +55,7 @@ From 7 December 2020 (when [PR #7](https://github.com/coq-community/docker-coq/p
 * Images for `coq ≥ 8.5` also contain the opam package `coq-native` (see the [CEP 48](https://github.com/coq/ceps/blob/master/text/048-packaging-coq-native.md#readme) for details).
 * The naming convention for all images is: **`coqorg/coq:$COQ_VERSION-ocaml-$OCAML_VERSION`** where:
   * `$COQ_VERSION` is a two-places version number (e.g., `8.13`) or `dev`.
-  * `$OCAML_VERSION` is among `4.02`, `4.05`, `4.07-flambda`, `4.08-flambda`, `4.09-flambda`, `4.10-flambda`, 4.11-flambda`,
+  * `$OCAML_VERSION` is among `4.02`, `4.05`, `4.07-flambda`, `4.08-flambda`, `4.09-flambda`, `4.10-flambda`, `4.11-flambda`,
   * depending on `$COQ_VERSION`, according to the correspondence below.
 * If the suffix `-ocaml-$OCAML_VERSION` is omitted:
   * Before 14 December 2020, the **"default tag"** will refer to a dual-switch image (with 4.05.0, 4.07.1+flambda).
