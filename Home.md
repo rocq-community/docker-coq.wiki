@@ -58,8 +58,8 @@ From 7 December 2020 (when [PR #7](https://github.com/coq-community/docker-coq/p
   * `$OCAML_VERSION` is among `4.02`, `4.05`, `4.07-flambda`, `4.08-flambda`, `4.09-flambda`, `4.10-flambda`, `4.11-flambda`,
   * depending on `$COQ_VERSION`, according to the correspondence below.
 * If the suffix `-ocaml-$OCAML_VERSION` is omitted:
-  * Before 14 December 2020, the **"default tag"** will refer to a dual-switch image (with 4.05.0, 4.07.1+flambda).
-  * From 14 December 2020, the **"default tag"** `coqorg/coq:$COQ_VERSION` will be a synonymous tag for `coqorg/coq:$COQ_VERSION-ocaml-4.07-flambda` (for Coq ≥ 8.7).
+  * Before 17 December 2020, the **"default tag"** will refer to a dual-switch image (with 4.05.0, 4.07.1+flambda).
+  * From 17 December 2020, the **"default tag"** `coqorg/coq:$COQ_VERSION` will be a synonymous tag for `coqorg/coq:$COQ_VERSION-ocaml-4.07-flambda` (for Coq ≥ 8.7).
 
 ```
 * $COQ_VERSION: $OCAML_VERSION
