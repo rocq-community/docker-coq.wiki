@@ -61,7 +61,7 @@ From 7 December 2020 (when [PR #7](https://github.com/coq-community/docker-coq/p
 * If the suffix `-ocaml-$OCAML_VERSION` is omitted:
   * Before 17 December 2020, the **"default tag"** will refer to a dual-switch image (with 4.05.0, 4.07.1+flambda).
   * From 17 December 2020, the **"default tag"** `coqorg/coq:$COQ_VERSION` will be a synonymous tag for `coqorg/coq:$COQ_VERSION-ocaml-4.07-flambda` (for Coq ≥ 8.7).
-* The naming convention for `coq ≥ 8.13` images containing the `coq-native` package is `coqorg/coq:$COQ_VERSION-native-ocaml-4.07` (with a regular 4.07.1 OCaml compiler).
+* The naming convention for `coq ≥ 8.13` images with `coq-native` is **`coqorg/coq:$COQ_VERSION-native-ocaml-4.07`** (with a regular 4.07.1 OCaml compiler).
 
 ```
 * $COQ_VERSION: $OCAML_VERSION
