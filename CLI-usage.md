@@ -41,9 +41,19 @@ Follow one of the following approaches:
 As the Docker daemon socket is owned by `root`, you will need to
 prepend all `docker` CLI commands by `sudo`.
 To do this automatically, a standard practice consists in adding the
-following alias in your `~/.bashrc` file:
+following alias in your `~/.bashrc` file
+(see e.g. [this thread](https://unix.stackexchange.com/q/622105/297058) for details):
 
-    alias docker='sudo docker'
+```bash
+__docker() {
+    if [[ "${BASH_SOURCE[*]}" =~ "bash-completion" ]]; then
+        docker "$@"
+    else
+        sudo docker "$@"
+    fi
+}
+alias docker=__docker
+```
 
 **Warning:** to avoid this, some tutorials on the web suggest instead
 to add your default Linux user to the `docker` group. *Don't do this*
