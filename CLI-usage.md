@@ -58,8 +58,8 @@ alias docker=__docker
 **Warning:** to avoid this, some tutorials on the web suggest instead
 to add your default Linux user to the `docker` group. *Don't do this*
 on your personal workstation, because this would amount to provide the
-default user with `root` permissions without `sudo`-like password
-prompt protection.
+default user with `root` permissions without `sudo` password
+prompt nor auditing.
 [(cf. doc)](https://docs.docker.com/engine/security/security/#docker-daemon-attack-surface)
 
 # Using the Docker-Coq images
