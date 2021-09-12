@@ -44,6 +44,7 @@ Up to 7 December 2020 (before [PR #7](https://github.com/coq-community/docker-co
 
 * All images contain `opam-depext` and a pinned version of the opam packages `ocamlfind`, `dune`, `num`, and `coq`.
 * Images for `coq ≥ 8.6` also contain the opam package `coq-bignums` (which was otherwise part of coq's stdlib for `8.4 ≤ coq ≤ 8.5`).
+* Images for `coq ≥ 8.8` and `ocaml ≥ 4.07` also contain the opam package `coq-serapi`.
 * Images for `8.4 ≤ coq ≤ 8.6` are only available with ocaml `4.02.3`.
 * Images for `coq ≥ 8.7` are available with ocaml `4.05.0` (default switch) and `4.07.1+flambda` (`$COMPILER_EDGE` switch).
 * Separate images for `coq ≥ 8.8` are also provided with ocaml `4.09.1+flambda` (they are single-switch images).
@@ -52,6 +53,7 @@ From 7 December 2020 (when [PR #7](https://github.com/coq-community/docker-coq/p
 
 * All images contain `opam-depext` and a pinned version of the opam packages `ocamlfind`, `dune`, `num`, and `coq`.
 * Images for `coq ≥ 8.6` also contain the opam package `coq-bignums` (which was otherwise part of coq's stdlib for `8.4 ≤ coq ≤ 8.5`).
+* Images for `coq ≥ 8.8` and `ocaml ≥ 4.07` also contain the opam package `coq-serapi`.
 * Images for `8.5 ≤ coq ≤ 8.12` also contain the opam package `coq-native` (see the [CEP 48](https://github.com/coq/ceps/blob/master/text/048-packaging-coq-native.md#readme) for details).
 * For `coq ≥ 8.13`, dedicated images are distributed with the `coq-native` package (given the "item 2" of [CEP 48](https://github.com/coq/ceps/blob/master/text/048-packaging-coq-native.md#readme) only deals with Coq 8.13+).
 * The naming convention for all images is: **`coqorg/coq:$COQ_VERSION-ocaml-$OCAML_VERSION`** where:
