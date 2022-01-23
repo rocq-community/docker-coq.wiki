@@ -42,7 +42,7 @@ As the Docker daemon socket is owned by `root`, you will need to
 prepend all `docker` CLI commands by `sudo`.
 To do this automatically, a standard practice consists in adding the
 following alias in your `~/.bashrc` file
-(see e.g. [this thread](https://unix.stackexchange.com/q/622105/297058) for details):
+(see e.g. [this thread](https://stackoverflow.com/a/65956808/9164010) for details):
 
 ```bash
 __docker() {
