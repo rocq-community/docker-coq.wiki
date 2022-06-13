@@ -69,6 +69,8 @@ Each Coq version will be prebuilt with four different OCaml versions:
 * **The last (two) compatible OCaml versions**.  
   (e.g., for Coq `8.15.2`: OCaml 4.14.0+flambda, 4.13.1+flambda, 4.12.1+flambda)
 
+This results in the following correspondance, which has been [automatically generated](https://github.com/coq-community/docker-coq/blob/master/admin.sh):
+
 ```yaml
 * Coq dev: 
       # coqorg/coq:dev
