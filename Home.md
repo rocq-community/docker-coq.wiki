@@ -66,7 +66,7 @@ For example:
 # coqorg/coq:8.13-native-ocaml-4.07
 ```
 
-### OCaml-versions policy
+## OCaml-versions policy
 
 The **policy for choosing the OCaml versions above** (which has been discussed in [#12](https://github.com/coq-community/docker-coq/issues/12#issuecomment-707165691)) can be phrased as follows.
 
