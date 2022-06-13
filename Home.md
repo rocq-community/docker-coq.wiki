@@ -16,7 +16,7 @@ The Docker-Coq images are based on [Debian 10 Slim](https://hub.docker.com/_/deb
 
 All images have `coq` as default user with UID = GID = 1000, along with `sudo` permissions.  
 
-Relying on the OCaml package manager [opam 2.0](https://opam.ocaml.org/doc/Manual.html), Coq is installed in *two* opam switches (resp. in a single opam switch for Coq ≤ 8.6).
+Relying on the OCaml package manager [opam 2.0](https://opam.ocaml.org/doc/Manual.html), Coq is installed in a single opam switches.
 
 A Docker image is provided for:
 - the **development version** of Coq (automatically built after each push to coq@master) *via* `coqorg/coq:dev`,
@@ -40,58 +40,81 @@ For convenience, some synonymous image tags are also provided (e.g., `coqorg/coq
 Summary of the provided features:
 
 * See the remarks above for details on the semantics of `coqorg/coq:dev` and `coqorg/coq:latest`.
-
-Up to 7 December 2020 (before [PR #7](https://github.com/coq-community/docker-coq/pull/7) is merged):
-
-* All images contain `opam-depext` and a pinned version of the opam packages `ocamlfind`, `dune`, `num`, and `coq`.
+* All images contain `opam-depext` and a pinned version of the opam packages `ocamlfind`, `dune`, `zarith`, `num`, and `coq`.
 * Images for `coq ≥ 8.6` also contain the opam package `coq-bignums` (which was otherwise part of coq's stdlib for `8.4 ≤ coq ≤ 8.5`).
 * Images for `coq ≥ 8.8` and `ocaml ≥ 4.07` also contain the opam package `coq-serapi`.
-* Images for `8.4 ≤ coq ≤ 8.6` are only available with ocaml `4.02.3`.
-* Images for `coq ≥ 8.7` are available with ocaml `4.05.0` (default switch) and `4.07.1+flambda` (`$COMPILER_EDGE` switch).
-* Separate images for `coq ≥ 8.8` are also provided with ocaml `4.09.1+flambda` (they are single-switch images).
-
-From 7 December 2020 (when [PR #7](https://github.com/coq-community/docker-coq/pull/7) will be deployed):
-
-* All images contain `opam-depext` and a pinned version of the opam packages `ocamlfind`, `dune`, `num`, and `coq`.
-* Images for `coq ≥ 8.6` also contain the opam package `coq-bignums` (which was otherwise part of coq's stdlib for `8.4 ≤ coq ≤ 8.5`).
-* Images for `coq ≥ 8.8` and `ocaml ≥ 4.07` also contain the opam package `coq-serapi`.
-* Images for `8.5 ≤ coq ≤ 8.12` also contain the opam package `coq-native` (see the [CEP 48](https://github.com/coq/ceps/blob/master/text/048-packaging-coq-native.md#readme) for details).
-* For `coq ≥ 8.13`, dedicated images are distributed with the `coq-native` package (given the "item 2" of [CEP 48](https://github.com/coq/ceps/blob/master/text/048-packaging-coq-native.md#readme) only deals with Coq 8.13+).
 * The naming convention for all images is: **`coqorg/coq:$COQ_VERSION-ocaml-$OCAML_VERSION`** where:
-  * `$COQ_VERSION` is a two-places version number (e.g., `8.13`) or `dev`.
-  * `$OCAML_VERSION` is among `4.02`, `4.05`, `4.07-flambda`, `4.08-flambda`, `4.09-flambda`, `4.10-flambda`, `4.11-flambda`,
-  * depending on `$COQ_VERSION`, according to the correspondence below.
+  * `$COQ_VERSION` is a two-places version number (e.g., `8.15`) or `dev`.
+  * `$OCAML_VERSION` correspond to the **"base"** image, tagged `coqorg/base:$OCAML_VERSION`.
+  * The possible values of `$OCAML_VERSION` depend on `$COQ_VERSION`, according to the correspondence below.
 * If the suffix `-ocaml-$OCAML_VERSION` is omitted:
-  * Before XX January 2021, the **"default tag"** will refer to a dual-switch image (with 4.05.0, 4.07.1+flambda).
-  * From XX January 2021 (1 week after the planned Discourse announce), the **"default tag"** `coqorg/coq:$COQ_VERSION` will be a synonymous tag for `coqorg/coq:$COQ_VERSION-ocaml-4.07-flambda` (for Coq ≥ 8.7).
-* The naming convention for `coq ≥ 8.13` images with `coq-native` is **`coqorg/coq:$COQ_VERSION-native-ocaml-4.07`** (with a regular 4.07.1 OCaml compiler).
+  * The image `coqorg/coq:$COQ_VERSION` contains the **`"default"`** ocaml version, mentioned below as well.
 
+```yaml
+* Coq dev: 
+      # coqorg/coq:dev
+      default: ['4.13.1-flambda']
+      # coqorg/coq:dev-ocaml-4.14-flambda
+      base: ['4.14.0-flambda', '4.13.1-flambda', '4.12.1-flambda', '4.09.0-flambda']
+ * Coq 8.15.2: 
+      default: ['4.07.1-flambda']
+      base: ['4.14.0-flambda', '4.13.1-flambda', '4.07.1-flambda', '4.05.0']
+ * Coq 8.14.1: 
+      default: ['4.07.1-flambda']
+      base: ['4.14.0-flambda', '4.13.1-flambda', '4.07.1-flambda', '4.05.0']
+ * Coq 8.13.2: 
+      default: ['4.07.1-flambda']
+      base: ['4.14.0-flambda', '4.13.1-flambda', '4.07.1-flambda', '4.05.0']
+ * Coq 8.12.2: 
+      default: ['4.07.1-flambda']
+      base: ['4.11.2-flambda', '4.10.2-flambda', '4.07.1-flambda', '4.05.0']
+ * Coq 8.11.2: 
+      default: ['4.07.1-flambda']
+      base: ['4.11.2-flambda', '4.10.2-flambda', '4.07.1-flambda', '4.05.0']
+ * Coq 8.10.2: 
+      default: ['4.07.1-flambda']
+      base: ['4.09.1-flambda', '4.08.1-flambda', '4.07.1-flambda', '4.05.0']
+ * Coq 8.9.1: 
+      default: ['4.07.1-flambda']
+      base: ['4.09.1-flambda', '4.08.1-flambda', '4.07.1-flambda', '4.05.0']
+ * Coq 8.8.2: 
+      default: ['4.07.1-flambda']
+      base: ['4.09.1-flambda', '4.08.1-flambda', '4.07.1-flambda', '4.05.0']
+ * Coq 8.7.2: 
+      default: ['4.07.1-flambda']
+      base: ['4.09.1-flambda', '4.08.1-flambda', '4.07.1-flambda', '4.05.0']
+ * Coq 8.6.1: 
+      default: ['4.02.3']
+      base: ['4.02.3']
+ * Coq 8.5.3: 
+      default: ['4.02.3']
+      base: ['4.02.3']
+ * Coq 8.4.6: 
+      default: ['4.02.3']
+      base: ['4.02.3']
 ```
-* $COQ_VERSION: $OCAML_VERSION
-* Coq dev: 4.05, 4.07-flambda, 4.11-flambda, 4.12-flambda
-* Coq 8.13: 4.05, 4.07-flambda, 4.11-flambda, 4.12-flambda
-* Coq 8.12: 4.05, 4.07-flambda, 4.10-flambda, 4.11-flambda
-* Coq 8.11: 4.05, 4.07-flambda, 4.10-flambda, 4.11-flambda
-* Coq 8.10: 4.05, 4.07-flambda, 4.08-flambda, 4.09-flambda
-* Coq 8.9: 4.05, 4.07-flambda, 4.08-flambda, 4.09-flambda
-* Coq 8.8: 4.05, 4.07-flambda, 4.08-flambda, 4.09-flambda
-* Coq 8.7: 4.05, 4.07-flambda, 4.08-flambda, 4.09-flambda
-* Coq 8.6: 4.02
-* Coq 8.5: 4.02
-* Coq 8.4: 4.02
-```
 
-The **policy for choosing these OCaml versions** (which has been discussed in [#12](https://github.com/coq-community/docker-coq/issues/12#issuecomment-707165691)) can be phrased as follows.
+### `coq-native` tags
 
-Each Coq version will be prebuilt with:
+* Images for `8.5 ≤ coq ≤ 8.12` also contain the opam package `coq-native` (see the [CEP 48](https://github.com/coq/ceps/blob/master/text/048-packaging-coq-native.md#readme) for details).
+* For `coq ≥ 8.13`, dedicated images are distributed with the `coq-native` package (given **`"item 2"`** of [CEP 48](https://github.com/coq/ceps/blob/master/text/048-packaging-coq-native.md#readme) only deals with `Coq ≥ 8.13`).
+* The naming convention for `coq ≥ 8.13` images with `coq-native` is **`coqorg/coq:$COQ_VERSION-native-ocaml-$OCAML_VERSION`** (without flambda).
 
-* OCaml 4.05.0 (which is to date, the **minimal version** supported by any Coq ≥ 8.10),
-* OCaml 4.07.1+flambda, which has been widely tested (see e.g. [this post](https://coq.discourse.group/t/install-notes-on-ocaml-versions-and-coq-configuration/713)) and is compatible with each Coq since 8.7,
-* **The last two compatible OCaml versions** (namely for Coq 8.12.1: OCaml 4.10.1+flambda and 4.11.1+flambda),
+### Docker-Coq OCaml-version policy
 
-which allows us to limit the number of Docker-Coq image variants of a given Coq release to four different OCaml versions.
+The **policy for choosing the OCaml versions above** (which has been discussed in [#12](https://github.com/coq-community/docker-coq/issues/12#issuecomment-707165691)) can be phrased as follows.
 
-Docker-Coq thus tracks the last two compatible versions of OCaml for each Coq version, so the ante-penultimate compatible OCaml **won't be available anymore** if a new OCaml is released and compatible with this Coq version.
+Each Coq version will be prebuilt with four different OCaml versions:
+
+* OCaml 4.05.0 (the **minimal version** for `8.10 ≤ Coq ≤ 8.15`) or OCaml 4.09.0 (the **minimal version** for `Coq ≥ 8.16`),
+* The **"default"** OCaml version (4.07.1+flambda for `8.7 ≤ Coq ≤ 8.15` | 4.13.1+flambda for `Coq ≥ 8.16`)
+* **The last compatible OCaml versions** (e.g., for Coq `8.15.2`: OCaml 4.14.0+flambda, 4.13.1+flambda, 4.12.1+flambda)
+
+Some hyperlinks of related discussions:
+* https://coq.discourse.group/t/install-notes-on-ocaml-versions-and-coq-configuration/713
+* https://coq.zulipchat.com/#narrow/stream/237656-Coq-devs-.26-plugin-devs/topic/.3E.3D.204.2E09.20and.20opam/near/281145755 (needs authentication)
+
+Docker-Coq thus tracks the last two compatible versions of OCaml for each Coq version, so if a new OCaml is released and compatible with this Coq version, the ante-penultimate compatible OCaml **won't be available anymore**.
 
 You can [browse the corresponding images on Docker Hub](https://hub.docker.com/r/coqorg/coq/tags) to see their labels, or click on the badge below and follow the "Supported tags and respective `Dockerfile` links" to obtain the source Dockerfiles.
 
