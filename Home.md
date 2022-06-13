@@ -46,9 +46,28 @@ Summary of the provided features:
 * The naming convention for all images is: **`coqorg/coq:$COQ_VERSION-ocaml-$OCAML_VERSION`** where:
   * `$COQ_VERSION` is a two-places version number (e.g., `8.15`) or `dev`.
   * `$OCAML_VERSION` correspond to the **"base"** image, tagged `coqorg/base:$OCAML_VERSION`.
-  * The possible values of `$OCAML_VERSION` depend on `$COQ_VERSION`, according to the correspondence below.
+  * The possible values of `$OCAML_VERSION` depend on `$COQ_VERSION`, according to the [correspondence](#ocaml-versions-policy) below.
 * If the suffix `-ocaml-$OCAML_VERSION` is omitted:
-  * The image `coqorg/coq:$COQ_VERSION` contains the **`"default"`** ocaml version, mentioned below as well.
+  * The image `coqorg/coq:$COQ_VERSION` contains the **`"default"`** ocaml version, mentioned [below](#ocaml-versions-policy) as well.
+
+### `coq-native` tags
+
+* Images for `8.5 ≤ coq ≤ 8.12` also contain the opam package `coq-native` (see the [CEP 48](https://github.com/coq/ceps/blob/master/text/048-packaging-coq-native.md#readme) for details).
+* For `coq ≥ 8.13`, dedicated images are distributed with the `coq-native` package (given **`"item 2"`** of [CEP 48](https://github.com/coq/ceps/blob/master/text/048-packaging-coq-native.md#readme) only deals with `Coq ≥ 8.13`).
+* The naming convention for `coq ≥ 8.13` images with `coq-native` is **`coqorg/coq:$COQ_VERSION-native-ocaml-$OCAML_VERSION`** (without flambda).
+
+### OCaml-versions policy
+
+The **policy for choosing the OCaml versions above** (which has been discussed in [#12](https://github.com/coq-community/docker-coq/issues/12#issuecomment-707165691)) can be phrased as follows.
+
+Each Coq version will be prebuilt with four different OCaml versions:
+
+* OCaml 4.09.0 (the **minimal version** for `Coq ≥ 8.16`)  
+  | OCaml 4.05.0 (the **minimal version** for `8.10 ≤ Coq ≤ 8.15`),
+* OCaml 4.13.1+flambda (the **`"default"`** version for `Coq ≥ 8.16`)  
+  | OCaml 4.07.1+flambda (the **`"default"`** version for `8.7 ≤ Coq ≤ 8.15`),
+* **The last (two) compatible OCaml versions**.  
+  (e.g., for Coq `8.15.2`: OCaml 4.14.0+flambda, 4.13.1+flambda, 4.12.1+flambda)
 
 ```yaml
 * Coq dev: 
@@ -93,25 +112,6 @@ Summary of the provided features:
       default: ['4.02.3']
       base: ['4.02.3']
 ```
-
-### `coq-native` tags
-
-* Images for `8.5 ≤ coq ≤ 8.12` also contain the opam package `coq-native` (see the [CEP 48](https://github.com/coq/ceps/blob/master/text/048-packaging-coq-native.md#readme) for details).
-* For `coq ≥ 8.13`, dedicated images are distributed with the `coq-native` package (given **`"item 2"`** of [CEP 48](https://github.com/coq/ceps/blob/master/text/048-packaging-coq-native.md#readme) only deals with `Coq ≥ 8.13`).
-* The naming convention for `coq ≥ 8.13` images with `coq-native` is **`coqorg/coq:$COQ_VERSION-native-ocaml-$OCAML_VERSION`** (without flambda).
-
-### Docker-Coq OCaml-version policy
-
-The **policy for choosing the OCaml versions above** (which has been discussed in [#12](https://github.com/coq-community/docker-coq/issues/12#issuecomment-707165691)) can be phrased as follows.
-
-Each Coq version will be prebuilt with four different OCaml versions:
-
-* OCaml 4.09.0 (the **minimal version** for `Coq ≥ 8.16`)  
-  | OCaml 4.05.0 (the **minimal version** for `8.10 ≤ Coq ≤ 8.15`),
-* OCaml 4.13.1+flambda (the **`"default"`** version for `Coq ≥ 8.16`)  
-  | OCaml 4.07.1+flambda (the **`"default"`** version for `8.7 ≤ Coq ≤ 8.15`),
-* **The last compatible OCaml versions**.  
-  (e.g., for Coq `8.15.2`: OCaml 4.14.0+flambda, 4.13.1+flambda, 4.12.1+flambda)
 
 Some hyperlinks of related discussions:
 * https://coq.discourse.group/t/install-notes-on-ocaml-versions-and-coq-configuration/713
