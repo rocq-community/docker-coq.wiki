@@ -68,7 +68,7 @@ For example:
 
 ## OCaml-versions policy
 
-The **policy for choosing the OCaml versions above** (which has been discussed in [#12](https://github.com/coq-community/docker-coq/issues/12#issuecomment-707165691)) can be phrased as follows.
+The **policy for choosing the available OCaml versions** can be phrased as follows.
 
 Each Coq version will be prebuilt with four different OCaml versions:
 
@@ -78,6 +78,9 @@ Each Coq version will be prebuilt with four different OCaml versions:
   | OCaml 4.07.1+flambda (the **`"default"`** version for `8.7 ≤ Coq ≤ 8.15`),
 * **The last (two) compatible OCaml versions**.  
   (e.g., for Coq `8.15.2`: OCaml 4.14.0+flambda, 4.13.1+flambda, 4.12.1+flambda)
+
+> **NOTE:**  
+> Docker-Coq thus tracks the last two compatible versions of OCaml for each Coq version, so if a new OCaml is released and compatible with this Coq version, the ante-penultimate compatible OCaml **won't be available anymore**.
 
 This results in the following correspondence, which has been [automatically generated](https://github.com/coq-community/docker-coq/blob/master/admin.sh):
 
@@ -126,10 +129,10 @@ This results in the following correspondence, which has been [automatically gene
 ```
 
 Some hyperlinks of related discussions:
-* https://coq.discourse.group/t/install-notes-on-ocaml-versions-and-coq-configuration/713
-* https://coq.zulipchat.com/#narrow/stream/237656-Coq-devs-.26-plugin-devs/topic/.3E.3D.204.2E09.20and.20opam/near/281145755 (needs authentication)
 
-Docker-Coq thus tracks the last two compatible versions of OCaml for each Coq version, so if a new OCaml is released and compatible with this Coq version, the ante-penultimate compatible OCaml **won't be available anymore**.
+* https://github.com/coq-community/docker-coq/issues/12#issuecomment-707165691
+* https://coq.zulipchat.com/#narrow/stream/237656-Coq-devs-.26-plugin-devs/topic/.3E.3D.204.2E09.20and.20opam/near/281145755 (needs authentication)
+* https://coq.discourse.group/t/install-notes-on-ocaml-versions-and-coq-configuration/713
 
 You can [browse the corresponding images on Docker Hub](https://hub.docker.com/r/coqorg/coq/tags) to see their labels, or click on the badge below and follow the "Supported tags and respective `Dockerfile` links" to obtain the source Dockerfiles.
 
