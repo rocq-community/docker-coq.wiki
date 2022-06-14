@@ -76,8 +76,7 @@ Each Coq version will be prebuilt with four different OCaml versions:
   | OCaml 4.05.0 (the **minimal version** for `8.10 ≤ Coq ≤ 8.15`),
 * OCaml 4.13.1+flambda (the **`"default"`** version for `Coq ≥ 8.16`)  
   | OCaml 4.07.1+flambda (the **`"default"`** version for `8.7 ≤ Coq ≤ 8.15`),
-* **The last (two) compatible OCaml versions**.  
-  (e.g., for Coq `8.15.2`: OCaml 4.14.0+flambda and 4.13.1+flambda)
+* **The last two compatible versions** (e.g., for Coq `8.15.2`: OCaml 4.14.0+flambda & 4.13.1+flambda)
 
 > **NOTE:**  
 > Docker-Coq thus tracks the last two compatible versions of OCaml for each Coq version, so if a new OCaml is released and compatible with this Coq version, the ante-penultimate compatible OCaml **won't be available anymore**.
