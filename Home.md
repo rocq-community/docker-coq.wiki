@@ -42,7 +42,7 @@ Summary of the provided features:
 * See the remarks above for details on the semantics of `coqorg/coq:dev` and `coqorg/coq:latest`.
 * All images contain `opam-depext` and a pinned version of the opam packages `ocamlfind`, `dune`, `zarith`, `num`, and `coq`.
 * Images for `coq ≥ 8.6` contain the opam package `coq-bignums` (which was part of coq's stdlib for `8.4 ≤ coq ≤ 8.5`).
-* Images for `8.8 ≤ coq < dev` and `ocaml ≥ 4.07` contain the opam package `coq-serapi` (useful for [Alectryon](https://github.com/cpitclaudel/alectryon#readme).
+* Images for `8.8 ≤ coq < dev` and `ocaml ≥ 4.07` contain the opam package `coq-serapi` (useful for [Alectryon](https://github.com/cpitclaudel/alectryon#readme)).
 * The naming convention for all images is: **`coqorg/coq:$COQ_VERSION-ocaml-$OCAML_VERSION`** where:
   * `$COQ_VERSION` is a two-place version number (e.g., `8.15`), `latest`, or `dev`.
   * `$OCAML_VERSION` correspond to the **`"base"`** image, tagged `coqorg/base:$OCAML_VERSION`.
