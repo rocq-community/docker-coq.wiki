@@ -45,25 +45,25 @@ Summary of the provided features:
 * Images for `coq ≥ 8.8` and `ocaml ≥ 4.07` also contain the opam package `coq-serapi`.
 * The naming convention for all images is: **`coqorg/coq:$COQ_VERSION-ocaml-$OCAML_VERSION`** where:
   * `$COQ_VERSION` is a two-place version number (e.g., `8.15`), `latest`, or `dev`.
-  * `$OCAML_VERSION` correspond to the **"base"** image, tagged `coqorg/base:$OCAML_VERSION`.
+  * `$OCAML_VERSION` correspond to the **`"base"`** image, tagged `coqorg/base:$OCAML_VERSION`.
   * The possible values of `$OCAML_VERSION` depend on `$COQ_VERSION`, according to the [correspondence](#ocaml-versions-policy) below.
 * If the suffix `-ocaml-$OCAML_VERSION` is omitted:
-  * The image `coqorg/coq:$COQ_VERSION` contains the **`"default"`** ocaml version, mentioned [below](#ocaml-versions-policy) as well.
+  * The image **`coqorg/coq:$COQ_VERSION`** contains the **`"default"`** ocaml version, mentioned [below](#ocaml-versions-policy) as well.
 
 ### `coq-native` tags
 
 * Images for `8.5 ≤ coq ≤ 8.12` also contain the opam package `coq-native` (see the [CEP 48](https://github.com/coq/ceps/blob/master/text/048-packaging-coq-native.md#readme) for details).
 * For `coq ≥ 8.13`, dedicated images are distributed with the `coq-native` package (given **`"item 2"`** of [CEP 48](https://github.com/coq/ceps/blob/master/text/048-packaging-coq-native.md#readme) only deals with `Coq ≥ 8.13`).
-* The naming convention for `coq ≥ 8.13` images with `coq-native` is **`coqorg/coq:$COQ_VERSION-native-ocaml-$OCAML_VERSION`** where:
+* The naming convention for `coq ≥ 8.13` images with `coq-native` is **`coqorg/coq:$COQ_VERSION-native`** where:
   * `$COQ_VERSION` is a two-place version number (e.g., `8.13`), `latest`, or `dev`.
-  * `$OCAML_VERSION` is the **`"default"`** ocaml version (*without flambda*).
+  * This image contains the **`"default"`** ocaml version (*without flambda*).
 
 For example:
 
 ```yaml
-# coqorg/coq:dev-native-ocaml-4.13
-# coqorg/coq:latest-native-ocaml-4.07
-# coqorg/coq:8.13-native-ocaml-4.07
+# coqorg/coq:dev-native
+# coqorg/coq:latest-native
+# coqorg/coq:8.13-native
 ```
 
 ## OCaml-versions policy
