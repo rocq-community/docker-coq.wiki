@@ -72,7 +72,7 @@ The **policy for choosing the available OCaml versions** can be phrased as follo
 
 Each Coq version will be prebuilt with four different OCaml versions:
 
-* OCaml 4.09.0 (the **minimal version** for `Coq ≥ 8.16`)  
+* OCaml 4.09.1 (the **minimal version** for `Coq ≥ 8.16`)  
   | OCaml 4.05.0 (the **minimal version** for `8.10 ≤ Coq ≤ 8.15`),
 * OCaml 4.13.1+flambda (the **`"default"`** version for `Coq ≥ 8.16`)  
   | OCaml 4.07.1+flambda (the **`"default"`** version for `8.7 ≤ Coq ≤ 8.15`),
