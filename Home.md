@@ -131,7 +131,7 @@ This results in the following correspondence, which has been [automatically gene
 ```
 
 Some hyperlinks of related discussions:
-
+* https://coq.discourse.group/t/ann-docker-coq-bump-to-debian-11-docker-coq-action-remove-ocaml-version-minimal/1702
 * https://github.com/coq-community/docker-coq/issues/12#issuecomment-707165691
 * https://coq.zulipchat.com/#narrow/stream/237656-Coq-devs-.26-plugin-devs/topic/.3E.3D.204.2E09.20and.20opam/near/281145755 (needs authentication)
 * https://coq.discourse.group/t/install-notes-on-ocaml-versions-and-coq-configuration/713
