@@ -89,7 +89,7 @@ This results in the following correspondence, which has been [automatically gene
       default: ['4.13.1-flambda']
       # coqorg/coq:dev-ocaml-4.14-flambda etc.
       base: ['4.14.0-flambda', '4.13.1-flambda', '4.12.1-flambda', '4.09.1-flambda']
-* Coq 8.16+rc1: 
+* Coq 8.16.0: 
       default: ['4.13.1-flambda']
       base: ['4.14.0-flambda', '4.13.1-flambda', '4.12.1-flambda', '4.09.1-flambda']
  * Coq 8.15.2: 
