@@ -37,7 +37,53 @@ For convenience, some synonymous image tags are also provided (e.g., `coqorg/coq
 [dockerhub-badge]: https://img.shields.io/badge/tags%20on-docker%20hub-blue.svg
 [dockerhub-link]: https://hub.docker.com/r/coqorg/coq#supported-tags "Supported tags on Docker Hub"
 
-Summary of the provided features:
+## How to inspect a tag
+
+One can always inspect the contents of a Docker image remotely (without running `docker pull $IMAGE_TAG; docker inspect $IMAGE_TAG`).
+
+It suffices to use the following service: **`https://explore.ggcr.dev/?image=$IMAGE_TAG`**
+
+→ e.g., https://explore.ggcr.dev/?image=coqorg/coq:dev
+
+Then click on the first link in `config.digest`.
+
+```
+For example, on 2023-09-06 at 14:40 UTC+2, the link at stake is
+
+https://explore.ggcr.dev/?blob=coqorg/coq@sha256:0742feff0a3070e85cf959928f243299dba037e5b17e023de15f7d2288be03ce&mt=application%2Fvnd.docker.container.image.v1%2Bjson&size=11441&manifest=coqorg/coq:dev@sha256:9851c78167e328012f84e28a8f8a35f5902a8b0e957040babdf9575581267595
+
+and it shows the following JSON:
+```
+
+```json
+"Env": [
+"PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+"OPAM_VERSION=2.1.3",
+"NJOBS=2",
+"OPAMPRECISETRACKING=1",
+"COMPILER=4.13.1+flambda",
+"OCAMLFIND_VERSION=1.9.6",
+"DUNE_VERSION=3.9.1",
+"ZARITH_VERSION=1.12",
+"COQ_EXTRA_OPAM=coq-bignums",
+"COQ_VERSION=dev"
+],
+"Labels": {
+"maintainer": "erik@martin-dorel.org",
+"org.label-schema.build-date": "2023-09-06T11:04:14Z",
+"org.label-schema.description": "Coq is a formal proof management system. It provides a formal language to write mathematical definitions, executable algorithms and theorems together with an environment for semi-interactive development of machine-checked proofs.",
+"org.label-schema.name": "The Coq Proof Assistant",
+"org.label-schema.schema-version": "1.0",
+"org.label-schema.url": "https://coq.inria.fr/",
+"org.label-schema.vcs-ref": "afaecfd",
+"org.label-schema.vcs-url": "https://github.com/coq/coq",
+"org.label-schema.vendor": "The Coq Development Team",
+"org.label-schema.version": "dev"
+},
+```
+which notably includes the SHA1 of the underlying coq.master commit: `afaecfd`.
+
+## High-level summary of the Docker-Coq images
 
 * See the remarks above for details on the semantics of `coqorg/coq:dev` and `coqorg/coq:latest`.
 * All images contain `opam-depext` and a pinned version of the opam packages `ocamlfind`, `dune`, `zarith`, `num`, and `coq`.
