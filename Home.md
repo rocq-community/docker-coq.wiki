@@ -43,9 +43,9 @@ One can always inspect the contents of a Docker image remotely (without running 
 
 It suffices to use the following service: **`https://explore.ggcr.dev/?image=$IMAGE_TAG`**
 
-→ e.g., https://explore.ggcr.dev/?image=coqorg/coq:dev
+e.g., https://explore.ggcr.dev/?image=coqorg/coq:dev
 
-Then click on the first link in `config.digest`.
+Then, click on the first link in `config.digest`.
 
 ```
 For example, on 2023-09-06 at 14:40 UTC+2, the link at stake is
