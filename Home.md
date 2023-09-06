@@ -56,30 +56,55 @@ and it shows the following JSON:
 ```
 
 ```json
-"Env": [
-"PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
-"OPAM_VERSION=2.1.3",
-"NJOBS=2",
-"OPAMPRECISETRACKING=1",
-"COMPILER=4.13.1+flambda",
-"OCAMLFIND_VERSION=1.9.6",
-"DUNE_VERSION=3.9.1",
-"ZARITH_VERSION=1.12",
-"COQ_EXTRA_OPAM=coq-bignums",
-"COQ_VERSION=dev"
-],
-"Labels": {
-"maintainer": "erik@martin-dorel.org",
-"org.label-schema.build-date": "2023-09-06T11:04:14Z",
-"org.label-schema.description": "Coq is a formal proof management system. It provides a formal language to write mathematical definitions, executable algorithms and theorems together with an environment for semi-interactive development of machine-checked proofs.",
-"org.label-schema.name": "The Coq Proof Assistant",
-"org.label-schema.schema-version": "1.0",
-"org.label-schema.url": "https://coq.inria.fr/",
-"org.label-schema.vcs-ref": "afaecfd",
-"org.label-schema.vcs-url": "https://github.com/coq/coq",
-"org.label-schema.vendor": "The Coq Development Team",
-"org.label-schema.version": "dev"
-},
+{
+  "config": {
+    "ArgsEscaped": true,
+    "Cmd": [
+      "/bin/bash",
+      "--login"
+    ],
+    "Entrypoint": [
+      "opam",
+      "exec",
+      "--"
+    ],
+    "Env": [
+      "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+      "OPAM_VERSION=2.1.3",
+      "NJOBS=2",
+      "OPAMPRECISETRACKING=1",
+      "COMPILER=4.13.1+flambda",
+      "OCAMLFIND_VERSION=1.9.6",
+      "DUNE_VERSION=3.9.1",
+      "ZARITH_VERSION=1.12",
+      "COQ_EXTRA_OPAM=coq-bignums",
+      "COQ_VERSION=dev"
+    ],
+    "Labels": {
+      "maintainer": "erik@martin-dorel.org",
+      "org.label-schema.build-date": "2023-09-06T11:04:14Z",
+      "org.label-schema.description": "Coq is a formal proof management system. It provides a formal language to write mathematical definitions, executable algorithms and theorems together with an environment for semi-interactive development of machine-checked proofs.",
+      "org.label-schema.name": "The Coq Proof Assistant",
+      "org.label-schema.schema-version": "1.0",
+      "org.label-schema.url": "https://coq.inria.fr/",
+      "org.label-schema.vcs-ref": "afaecfd",
+      "org.label-schema.vcs-url": "https://github.com/coq/coq",
+      "org.label-schema.vendor": "The Coq Development Team",
+      "org.label-schema.version": "dev"
+    },
+    "OnBuild": null,
+    "Shell": [
+      "/bin/bash",
+      "--login",
+      "-o",
+      "pipefail",
+      "-c"
+    ],
+    "User": "coq",
+    "WorkingDir": "/home/coq"
+  },
+  "…": "…"
+}
 ```
 which notably includes the SHA1 of the underlying coq.master commit: `afaecfd`.
 
