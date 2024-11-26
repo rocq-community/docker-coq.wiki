@@ -93,7 +93,7 @@ For comprehensive documentation on GitLab CI, see the following pages:
 
 ## Related links
 
-* See also [Guillaume Claret](https://github.com/clarus/)'s blog article [Continuous testing for Coq projects](http://coq-blog.clarus.me/continuous-testing-for-coq-projects.html) (Travis CI config + **`.opam`** file).
+* See also [Guillaume Claret](https://github.com/clarus/)'s blog article [Continuous testing for Coq projects](https://github.com/clarus/coq-blog/blob/master/posts/2019-07-25%20Continuous%20testing%20for%20Coq%20projects.md) (Travis CI config + **`.opam`** file).
 
 * Some additional examples of templates using both [Nix](https://github.com/coq-community/manifesto/wiki/Continuous-Integration-with-Nix) and the [docker-coq-travis-ci-demo-1](https://github.com/erikmd/docker-coq-travis-ci-demo-1) setup, are available in the **[`coq-community/templates`](https://github.com/coq-community/templates)** repository.
 * If your project under test relies on **[math-comp](https://github.com/math-comp/math-comp)**, you might be interested in using the [mathcomp/mathcomp](https://hub.docker.com/r/mathcomp/mathcomp) or [mathcomp/mathcomp-dev](https://hub.docker.com/r/mathcomp/mathcomp-dev) Docker images, which contain the opam package `coq-mathcomp-character` and its dependencies prebuilt.
