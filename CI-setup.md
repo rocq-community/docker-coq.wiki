@@ -36,7 +36,7 @@ e.g. [this page](https://docs.travis-ci.com/user/docker/).
 
 Also, you might want to take a look at the [coq-community templates project](https://github.com/coq-community/templates#readme), which incorporate a template to generate a Travis CI configuration with docker-coq + opam as well as Nix.
 
-Finally, you may be interested in [Guillaume Claret](https://github.com/clarus/)'s blog article [Continuous testing for Coq projects](http://coq-blog.clarus.me/continuous-testing-for-coq-projects.html), which describes a complete Travis CI configuration for a typical Coq project, endowed with a `.opam` conf file.
+Finally, you may be interested in [Guillaume Claret](https://github.com/clarus/)'s blog article [Continuous testing for Coq projects](https://github.com/clarus/coq-blog/blob/master/posts/2019-07-25%20Continuous%20testing%20for%20Coq%20projects.md), which describes a complete Travis CI configuration for a typical Coq project, endowed with a `.opam` conf file.
 
 ## GitLab CI config
 
