@@ -160,18 +160,30 @@ This results in the following correspondence, which has been [automatically gene
       default: ['4.13.1-flambda']
       # coqorg/coq:dev-ocaml-4.14-flambda etc.
       base: ['4.14.0-flambda', '4.13.1-flambda', '4.12.1-flambda', '4.09.1-flambda']
-* Coq 8.16.0: 
+* Coq 8.20.1: 
       default: ['4.13.1-flambda']
       base: ['4.14.0-flambda', '4.13.1-flambda', '4.12.1-flambda', '4.09.1-flambda']
+* Coq 8.19.2: 
+      default: ['4.13.1-flambda']
+      base: ['4.14.0-flambda', '4.13.1-flambda', '4.12.1-flambda', '4.09.1-flambda']
+* Coq 8.18.0: 
+      default: ['4.13.1-flambda']
+      base: ['4.14.0-flambda', '4.13.1-flambda', '4.12.1-flambda', '4.09.1-flambda']
+* Coq 8.17.1: 
+      default: ['4.13.1-flambda']
+      base: ['4.14.0-flambda', '4.13.1-flambda', '4.12.1-flambda', '4.09.1-flambda']
+* Coq 8.16.1: 
+      default: ['4.13.1-flambda']
+      base: ['4.14.2-flambda', '4.13.1-flambda', '4.12.1-flambda', '4.09.1-flambda']
  * Coq 8.15.2: 
       default: ['4.07.1-flambda']
-      base: ['4.14.0-flambda', '4.13.1-flambda', '4.07.1-flambda', '4.05.0']
+      base: ['4.14.2-flambda', '4.13.1-flambda', '4.07.1-flambda', '4.05.0']
  * Coq 8.14.1: 
       default: ['4.07.1-flambda']
-      base: ['4.14.0-flambda', '4.13.1-flambda', '4.07.1-flambda', '4.05.0']
+      base: ['4.14.2-flambda', '4.13.1-flambda', '4.07.1-flambda', '4.05.0']
  * Coq 8.13.2: 
       default: ['4.07.1-flambda']
-      base: ['4.14.0-flambda', '4.13.1-flambda', '4.07.1-flambda', '4.05.0']
+      base: ['4.14.2-flambda', '4.13.1-flambda', '4.07.1-flambda', '4.05.0']
  * Coq 8.12.2: 
       default: ['4.07.1-flambda']
       base: ['4.11.2-flambda', '4.10.2-flambda', '4.07.1-flambda', '4.05.0']
